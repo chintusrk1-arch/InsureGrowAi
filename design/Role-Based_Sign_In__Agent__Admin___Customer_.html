@@ -1,0 +1,688 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InsureGrow AI — Role-Based Sign In</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f868cb7eb77eaaad===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'cat-life': '#445FE7',
+        'cat-health': '#00B86C',
+        'cat-business': '#E0B808',
+        'cat-disability': '#DE2567',
+        'cat-property': '#D53811',
+        'success': '#006C47',
+        'warning': '#B45309',
+        'info': '#1D4ED8',
+        'light-primary': '#03140D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#172921',
+        'light-on-primary-container': '#7D9186',
+        'light-secondary': '#006C47',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#8AF5BE',
+        'light-on-secondary-container': '#00714B',
+        'light-tertiary': '#00093F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#001873',
+        'light-on-tertiary-container': '#6B82FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F9F9',
+        'light-on-background': '#1A1C1C',
+        'light-surface': '#F9F9F9',
+        'light-surface-dim': '#DADADA',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F3F4',
+        'light-surface-container': '#EEEEEE',
+        'light-surface-container-high': '#E8E8E8',
+        'light-surface-container-highest': '#E2E2E2',
+        'light-on-surface': '#1A1C1C',
+        'light-surface-variant': '#DEE4DF',
+        'light-on-surface-variant': '#424844',
+        'light-outline': '#737874',
+        'light-outline-variant': '#C2C8C3',
+        'light-inverse-surface': '#2F3131',
+        'light-inverse-on-surface': '#F0F1F1',
+        'light-inverse-primary': '#B6CBBF',
+        'dark-primary': '#B6CBBF',
+        'dark-on-primary': '#22342C',
+        'dark-primary-container': '#172921',
+        'dark-on-primary-container': '#7D9186',
+        'dark-secondary': '#71DBA6',
+        'dark-on-secondary': '#003823',
+        'dark-secondary-container': '#34A373',
+        'dark-on-secondary-container': '#000703',
+        'dark-tertiary': '#BAC3FF',
+        'dark-on-tertiary': '#00208F',
+        'dark-tertiary-container': '#001873',
+        'dark-on-tertiary-container': '#6B82FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121414',
+        'dark-on-background': '#E2E2E2',
+        'dark-surface': '#121414',
+        'dark-surface-dim': '#121414',
+        'dark-surface-bright': '#37393A',
+        'dark-surface-container-lowest': '#0C0F0F',
+        'dark-surface-container-low': '#1A1C1C',
+        'dark-surface-container': '#1E2020',
+        'dark-surface-container-high': '#282A2B',
+        'dark-surface-container-highest': '#333535',
+        'dark-on-surface': '#E2E2E2',
+        'dark-surface-variant': '#424844',
+        'dark-on-surface-variant': '#C2C8C3',
+        'dark-outline': '#8C928E',
+        'dark-outline-variant': '#424844',
+        'dark-inverse-surface': '#E2E2E2',
+        'dark-inverse-on-surface': '#2F3131',
+        'dark-inverse-primary': '#4F6359',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Serif"', 'sans-serif'],
+        'headline': ['"Instrument Serif"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <main class="min-h-screen flex flex-col items-center justify-center px-gutter-md py-gutter-xl pb-24 bg-light-surface">
+
+    <!-- Minimal Brand Header -->
+    <div class="w-full max-w-md flex items-center justify-between mb-gutter-lg">
+      <a href="../customer-portal-gap-finder/CustomerPortalGapFinder.html" class="inline-flex items-center gap-gutter-sm text-light-on-surface hover:opacity-80">
+        <span class="w-8 h-8 bg-light-primary text-light-on-primary flex items-center justify-center rounded-sm">
+          <span class="material-symbols-outlined text-[18px]">shield_with_heart</span>
+        </span>
+        <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">InsureGrow AI</span>
+      </a>
+      <a href="../customer-portal-gap-finder/CustomerPortalGapFinder.html" class="font-label text-label-sm text-light-on-surface-variant hover:text-light-on-surface inline-flex items-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_back</span>
+        <span>Back to Portal</span>
+      </a>
+    </div>
+
+    <!-- Centered Auth Card -->
+    <section class="w-full max-w-md bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-xl flex flex-col gap-gutter-lg relative">
+      <span aria-hidden="true" class="w-1 h-1 bg-light-primary absolute top-2 left-2"></span>
+      <span aria-hidden="true" class="w-1 h-1 bg-light-primary absolute top-2 right-2"></span>
+
+      <!-- VIEW 1: Sign In -->
+      <div id="signInView" class="flex flex-col gap-gutter-lg">
+        <header class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider">ROLE-BASED AUTHENTICATION</span>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+            Sign in to your workspace
+          </h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Select your role to access assigned leads, carrier telemetry, or your protection plan.
+          </p>
+        </header>
+
+        <!-- 4 Role Tabs -->
+        <div role="tablist" aria-label="User role" class="grid grid-cols-2 gap-gutter-xs p-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-sm">
+          <button type="button" role="tab" aria-selected="true" onclick="selectRole(&#39;agent&#39;, this)" class="role-tab px-gutter-sm py-gutter-xs bg-light-primary text-light-on-primary rounded-sm font-label text-label-sm text-center">
+            Insurance Agent
+          </button>
+          <button type="button" role="tab" aria-selected="false" onclick="selectRole(&#39;company&#39;, this)" class="role-tab px-gutter-sm py-gutter-xs text-light-on-surface-variant hover:text-light-on-surface rounded-sm font-label text-label-sm text-center">
+            Company Admin
+          </button>
+          <button type="button" role="tab" aria-selected="false" onclick="selectRole(&#39;super&#39;, this)" class="role-tab px-gutter-sm py-gutter-xs text-light-on-surface-variant hover:text-light-on-surface rounded-sm font-label text-label-sm text-center">
+            Super Admin
+          </button>
+          <button type="button" role="tab" aria-selected="false" onclick="selectRole(&#39;customer&#39;, this)" class="role-tab px-gutter-sm py-gutter-xs text-light-on-surface-variant hover:text-light-on-surface rounded-sm font-label text-label-sm text-center">
+            Customer
+          </button>
+        </div>
+
+        <!-- Sign In Form -->
+        <form onsubmit="handleSignIn(event)" class="flex flex-col gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span id="idLabel" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Agent email or License ID</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">badge</span>
+              <input id="loginId" type="text" required value="elena.rostova@northstar.co" class="w-full pl-9 pr-gutter-md py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </div>
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Password</span>
+              <button type="button" onclick="switchAuthView(&#39;forgot&#39;)" class="font-label text-label-sm text-light-secondary hover:underline">
+                Forgot password?
+              </button>
+            </div>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">lock</span>
+              <input id="loginPassword" type="password" required value="••••••••••••" class="w-full pl-9 pr-10 py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <button type="button" onclick="togglePassword(&#39;loginPassword&#39;, &#39;pwEyeIcon&#39;)" aria-label="Toggle password visibility" class="absolute right-3 text-light-on-surface-variant hover:text-light-on-surface">
+                <span id="pwEyeIcon" class="material-symbols-outlined text-[18px]">visibility</span>
+              </button>
+            </div>
+          </label>
+
+          <!-- Role Permission Preview -->
+          <div class="p-gutter-sm bg-light-surface-container-low border border-dashed border-light-outline-variant rounded-sm flex items-start gap-gutter-xs">
+            <span class="material-symbols-outlined text-[16px] text-light-secondary mt-0.5 shrink-0" aria-hidden="true">verified_user</span>
+            <p id="rolePermText" class="font-label text-label-sm text-light-on-surface-variant">
+              Access: Assigned AI leads, customer callback queue, and policy conversion tracking.
+            </p>
+          </div>
+
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" id="submitBtn" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-light-primary text-light-on-primary rounded-sm border border-light-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+            <span id="submitBtnText" data-design-text-token="label-lg" class="font-label text-label-lg">Sign In to Agent Dashboard</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </button>
+        </form>
+
+        <!-- Quick Demo & Registration Link -->
+        <div class="pt-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="font-label text-label-sm text-light-on-surface-variant">Demo account pre-filled</span>
+            <button type="button" onclick="fillDemo()" class="font-label text-label-sm text-light-secondary hover:underline">Reset demo credentials</button>
+          </div>
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="font-label text-label-sm text-light-on-surface-variant">New insurance agent?</span>
+            <button type="button" onclick="switchAuthView(&#39;register&#39;)" class="font-label text-label-sm text-light-secondary hover:underline">Register as an Agent</button>
+          </div>
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="font-label text-label-sm text-light-on-surface-variant">New customer?</span>
+            <button type="button" onclick="switchAuthView(&#39;customerSignup&#39;)" class="font-label text-label-sm text-light-secondary hover:underline">Create an account</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- VIEW 2: Forgot Password Recovery -->
+      <div id="forgotView" hidden class="flex flex-col gap-gutter-lg">
+        <header class="flex flex-col gap-gutter-xs">
+          <button type="button" onclick="switchAuthView(&#39;signin&#39;)" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-on-surface-variant hover:text-light-on-surface w-fit">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_back</span>
+            <span>Back to Sign In</span>
+          </button>
+          <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider mt-gutter-xs">ACCOUNT RECOVERY</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+            Reset your password
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Enter your registered email or Agent License ID to receive a 6-digit verification code.
+          </p>
+        </header>
+
+        <!-- Step 1: Request Code -->
+        <form id="forgotStep1" onsubmit="handleSendRecovery(event)" class="flex flex-col gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Registered Email or License ID</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">mail</span>
+              <input id="recoveryEmail" type="text" required value="elena.rostova@northstar.co" class="w-full pl-9 pr-gutter-md py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </div>
+          </label>
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-light-primary text-light-on-primary rounded-sm border border-light-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Send Verification Code</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">send</span>
+          </button>
+        </form>
+
+        <!-- Step 2: Verify & Set New Password -->
+        <form id="forgotStep2" hidden onsubmit="handleResetPassword(event)" class="flex flex-col gap-gutter-md">
+          <div class="p-gutter-sm bg-light-surface-container-low border border-light-outline-variant rounded-sm flex items-start gap-gutter-xs">
+            <span class="material-symbols-outlined text-[16px] text-light-secondary mt-0.5 shrink-0" aria-hidden="true">mark_email_read</span>
+            <p class="font-label text-label-sm text-light-on-surface-variant">
+              Verification code sent to <strong id="recoverySentTarget" class="text-light-on-surface">elena.rostova@northstar.co</strong>.
+            </p>
+          </div>
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">6-Digit Verification Code</span>
+            <input id="recoveryCode" type="text" required value="482910" class="w-full px-gutter-md py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-body text-body-md tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">New Password</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">lock_reset</span>
+              <input id="newPassword" type="password" required value="••••••••••••" class="w-full pl-9 pr-10 py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <button type="button" onclick="togglePassword(&#39;newPassword&#39;, &#39;newPwEyeIcon&#39;)" aria-label="Toggle new password visibility" class="absolute right-3 text-light-on-surface-variant hover:text-light-on-surface">
+                <span id="newPwEyeIcon" class="material-symbols-outlined text-[18px]">visibility</span>
+              </button>
+            </div>
+          </label>
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-light-primary text-light-on-primary rounded-sm border border-light-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Update Password &amp; Sign In</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">check</span>
+          </button>
+        </form>
+      </div>
+
+      <!-- VIEW 3: New Agent Registration -->
+      <div id="registerView" hidden class="flex flex-col gap-gutter-lg">
+        <header class="flex flex-col gap-gutter-xs">
+          <button type="button" onclick="switchAuthView(&#39;signin&#39;)" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-on-surface-variant hover:text-light-on-surface w-fit">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_back</span>
+            <span>Back to Sign In</span>
+          </button>
+          <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider mt-gutter-xs">AGENT ONBOARDING</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+            Register as an agent
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Verify your carrier license to receive AI-qualified leads and manage customer callbacks.
+          </p>
+        </header>
+
+        <form id="registerForm" onsubmit="handleAgentRegister(event)" class="flex flex-col gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Full Name</span>
+            <input id="regName" type="text" required placeholder="e.g. Jordan Mercer" class="w-full px-gutter-md py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Work Email</span>
+            <input id="regEmail" type="email" required placeholder="agent@carrier.com" class="w-full px-gutter-md py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">NPN / License ID</span>
+              <input id="regLicense" type="text" required placeholder="NPN-8492014" class="w-full px-gutter-md py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-body text-body-md tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Carrier Affiliation</span>
+              <select id="regCarrier" class="w-full px-gutter-md py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                <option value="Northstar Life &amp; Health">Northstar Life &amp; Health</option>
+                <option value="Aegis Mutual">Aegis Mutual</option>
+                <option value="Harborstone Commercial">Harborstone Commercial</option>
+                <option value="Independent Broker">Independent Broker</option>
+              </select>
+            </label>
+          </div>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Create Password</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">lock</span>
+              <input id="regPassword" type="password" required minlength="8" placeholder="Minimum 8 characters" class="w-full pl-9 pr-10 py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <button type="button" onclick="togglePassword(&#39;regPassword&#39;, &#39;regPwEyeIcon&#39;)" aria-label="Toggle registration password visibility" class="absolute right-3 text-light-on-surface-variant hover:text-light-on-surface">
+                <span id="regPwEyeIcon" class="material-symbols-outlined text-[18px]">visibility</span>
+              </button>
+            </div>
+          </label>
+
+          <div class="p-gutter-sm bg-light-surface-container-low border border-dashed border-light-outline-variant rounded-sm flex items-start gap-gutter-xs">
+            <span class="material-symbols-outlined text-[16px] text-light-secondary mt-0.5 shrink-0" aria-hidden="true">verified_user</span>
+            <p class="font-label text-label-sm text-light-on-surface-variant">
+              Agent accounts are verified against participating carrier rosters before lead routing is enabled.
+            </p>
+          </div>
+
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-light-primary text-light-on-primary rounded-sm border border-light-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Create Agent Account</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">person_add</span>
+          </button>
+        </form>
+
+        <!-- Post-registration confirmation -->
+        <div id="registerSuccess" hidden class="flex flex-col gap-gutter-md">
+          <div class="p-gutter-md bg-light-surface-container-low border border-light-outline-variant rounded-sm flex flex-col gap-gutter-xs">
+            <div class="flex items-center gap-gutter-xs text-light-secondary">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">check_circle</span>
+              <span class="font-label text-label-md">Agent Profile Created</span>
+            </div>
+            <p id="regSuccessSummary" class="font-body text-body-md text-light-on-surface-variant"></p>
+          </div>
+          <a href="../agent-dashboard/AgentDashboard.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-light-primary text-light-on-primary rounded-sm border border-light-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Continue to Agent Dashboard</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- VIEW 4: Multi-Factor Verification -->
+      <div id="mfaView" hidden class="flex flex-col gap-gutter-lg">
+        <header class="flex flex-col gap-gutter-xs">
+          <button type="button" onclick="switchAuthView(&#39;signin&#39;)" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-on-surface-variant hover:text-light-on-surface w-fit">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_back</span>
+            <span>Back to Sign In</span>
+          </button>
+          <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider mt-gutter-xs">MULTI-FACTOR VERIFICATION</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+            Verify your identity
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Enter the 6-digit code from your authenticator app or SMS for <strong id="mfaAccountTarget" class="text-light-on-surface">elena.rostova@northstar.co</strong>.
+          </p>
+        </header>
+
+        <form onsubmit="handleMfaVerify(event)" class="flex flex-col gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">6-Digit Security Code</span>
+              <button type="button" onclick="showToast(&#39;New 6-digit MFA code sent.&#39;)" class="font-label text-label-sm text-light-secondary hover:underline">
+                Resend code
+              </button>
+            </div>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">pin</span>
+              <input id="mfaCode" type="text" required value="619402" maxlength="6" class="w-full pl-9 pr-gutter-md py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-body text-body-md tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </div>
+          </label>
+
+          <label class="flex items-center gap-gutter-xs cursor-pointer">
+            <input type="checkbox" checked class="rounded-sm border-light-outline-variant text-light-primary focus:ring-light-primary">
+            <span class="font-label text-label-sm text-light-on-surface-variant">Trust this device for 30 days</span>
+          </label>
+
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-light-primary text-light-on-primary rounded-sm border border-light-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+            <span id="mfaSubmitText" data-design-text-token="label-lg" class="font-label text-label-lg">Verify &amp; Continue</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">verified</span>
+          </button>
+        </form>
+      </div>
+
+      <!-- VIEW 5: Customer Sign-Up -->
+      <div id="customerSignUpView" hidden class="flex flex-col gap-gutter-lg">
+        <header class="flex flex-col gap-gutter-xs">
+          <button type="button" onclick="switchAuthView(&#39;signin&#39;)" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-on-surface-variant hover:text-light-on-surface w-fit">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_back</span>
+            <span>Back to Sign In</span>
+          </button>
+          <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider mt-gutter-xs">CUSTOMER PORTAL</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+            Create your account
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            Save your AI Protection Gap assessment, compare policies, and connect with an advisor.
+          </p>
+        </header>
+
+        <form id="customerSignUpForm" onsubmit="handleCustomerSignUp(event)" class="flex flex-col gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Full Name</span>
+            <input id="custName" type="text" required placeholder="e.g. Maya Carter" class="w-full px-gutter-md py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Email Address</span>
+            <input id="custEmail" type="email" required placeholder="you@example.com" class="w-full px-gutter-md py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Phone Number</span>
+            <input id="custPhone" type="tel" required placeholder="(555) 234-8910" class="w-full px-gutter-md py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-body text-body-md tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Password</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">lock</span>
+              <input id="custPassword" type="password" required minlength="8" placeholder="Minimum 8 characters" class="w-full pl-9 pr-10 py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <button type="button" onclick="togglePassword(&#39;custPassword&#39;, &#39;custPwEyeIcon&#39;)" aria-label="Toggle customer password visibility" class="absolute right-3 text-light-on-surface-variant hover:text-light-on-surface">
+                <span id="custPwEyeIcon" class="material-symbols-outlined text-[18px]">visibility</span>
+              </button>
+            </div>
+          </label>
+
+          <label class="flex items-start gap-gutter-xs cursor-pointer">
+            <input type="checkbox" required checked class="mt-0.5 rounded-sm border-light-outline-variant text-light-primary focus:ring-light-primary">
+            <span class="font-label text-label-sm text-light-on-surface-variant">
+              I consent to data processing for personalized protection estimates and advisor callbacks.
+            </span>
+          </label>
+
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-light-primary text-light-on-primary rounded-sm border border-light-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Create Customer Account</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </button>
+        </form>
+
+        <div id="customerSignUpSuccess" hidden class="flex flex-col gap-gutter-md">
+          <div class="p-gutter-md bg-light-surface-container-low border border-light-outline-variant rounded-sm flex flex-col gap-gutter-xs">
+            <div class="flex items-center gap-gutter-xs text-light-secondary">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">check_circle</span>
+              <span class="font-label text-label-md">Customer Account Ready</span>
+            </div>
+            <p id="custSuccessSummary" class="font-body text-body-md text-light-on-surface-variant"></p>
+          </div>
+          <a href="../customer-portal-gap-finder/CustomerPortalGapFinder.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-light-primary text-light-on-primary rounded-sm border border-light-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Continue to Protection Gap Finder</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="toastBanner" hidden role="status" class="fixed bottom-6 right-6 z-50 bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm rounded-sm flex items-center gap-gutter-sm">
+    <span class="material-symbols-outlined text-[18px]">check_circle</span>
+    <span id="toastText" class="font-label text-label-md"></span>
+  </div>
+
+  <script>
+    var roles = {
+      agent: {
+        label: 'Agent email or License ID',
+        demoId: 'elena.rostova@northstar.co',
+        perm: 'Access: Assigned AI leads, customer callback queue, and policy conversion tracking.',
+        cta: 'Sign In to Agent Dashboard',
+        dest: '../agent-dashboard/AgentDashboard.html'
+      },
+      company: {
+        label: 'Company Admin work email',
+        demoId: 'admin@northstar.co',
+        perm: 'Access: Carrier performance, agent roster, lead routing, and policy catalog.',
+        cta: 'Sign In to Company Admin',
+        dest: '../company-admin-dashboard/CompanyAdminDashboard.html'
+      },
+      super: {
+        label: 'Super Admin email',
+        demoId: 'governance@insuregrow.ai',
+        perm: 'Access: Participating insurers, platform AI telemetry, and RBAC permissions.',
+        cta: 'Sign In to Super Admin Console',
+        dest: '../super-admin-dashboard/SuperAdminDashboard.html'
+      },
+      customer: {
+        label: 'Customer email address',
+        demoId: 'maya@carterstudio.co',
+        perm: 'Access: AI Protection Gap Finder, AI Advisor chat, and Policy Explorer.',
+        cta: 'Sign In to Customer Portal',
+        dest: '../customer-portal-gap-finder/CustomerPortalGapFinder.html'
+      }
+    };
+
+    var currentRole = 'agent';
+
+    function selectRole(role, btn) {
+      currentRole = role;
+      var cfg = roles[role];
+      document.querySelectorAll('.role-tab').forEach(function (b) {
+        b.className = 'role-tab px-gutter-sm py-gutter-xs text-light-on-surface-variant hover:text-light-on-surface rounded-sm font-label text-label-sm text-center';
+        b.setAttribute('aria-selected', 'false');
+      });
+      btn.className = 'role-tab px-gutter-sm py-gutter-xs bg-light-primary text-light-on-primary rounded-sm font-label text-label-sm text-center';
+      btn.setAttribute('aria-selected', 'true');
+
+      document.getElementById('idLabel').textContent = cfg.label;
+      document.getElementById('loginId').value = cfg.demoId;
+      document.getElementById('rolePermText').textContent = cfg.perm;
+      document.getElementById('submitBtnText').textContent = cfg.cta;
+    }
+
+    function switchAuthView(view) {
+      document.getElementById('signInView').setAttribute('hidden', '');
+      document.getElementById('forgotView').setAttribute('hidden', '');
+      document.getElementById('registerView').setAttribute('hidden', '');
+      document.getElementById('mfaView').setAttribute('hidden', '');
+      document.getElementById('customerSignUpView').setAttribute('hidden', '');
+
+      if (view === 'forgot') {
+        document.getElementById('forgotStep1').removeAttribute('hidden');
+        document.getElementById('forgotStep2').setAttribute('hidden', '');
+        var currentId = document.getElementById('loginId').value.trim();
+        if (currentId) document.getElementById('recoveryEmail').value = currentId;
+        document.getElementById('forgotView').removeAttribute('hidden');
+      } else if (view === 'register') {
+        document.getElementById('registerForm').removeAttribute('hidden');
+        document.getElementById('registerSuccess').setAttribute('hidden', '');
+        document.getElementById('registerView').removeAttribute('hidden');
+      } else if (view === 'mfa') {
+        document.getElementById('mfaAccountTarget').textContent = document.getElementById('loginId').value.trim();
+        document.getElementById('mfaSubmitText').textContent = 'Verify & ' + roles[currentRole].cta;
+        document.getElementById('mfaView').removeAttribute('hidden');
+      } else if (view === 'customerSignup') {
+        document.getElementById('customerSignUpForm').removeAttribute('hidden');
+        document.getElementById('customerSignUpSuccess').setAttribute('hidden', '');
+        document.getElementById('customerSignUpView').removeAttribute('hidden');
+      } else {
+        document.getElementById('signInView').removeAttribute('hidden');
+      }
+    }
+
+    function togglePassword(inputId, iconId) {
+      var input = document.getElementById(inputId || 'loginPassword');
+      var icon = document.getElementById(iconId || 'pwEyeIcon');
+      if (input.type === 'password') {
+        input.type = 'text';
+        icon.textContent = 'visibility_off';
+      } else {
+        input.type = 'password';
+        icon.textContent = 'visibility';
+      }
+    }
+
+    function fillDemo() {
+      document.getElementById('loginId').value = roles[currentRole].demoId;
+      document.getElementById('loginPassword').value = '••••••••••••';
+      showToast('Demo credentials loaded.');
+    }
+
+    function handleSignIn(e) {
+      e.preventDefault();
+      switchAuthView('mfa');
+      showToast('6-digit MFA code sent to your device.');
+    }
+
+    function handleMfaVerify(e) {
+      e.preventDefault();
+      window.location.href = roles[currentRole].dest;
+    }
+
+    function handleSendRecovery(e) {
+      e.preventDefault();
+      var target = document.getElementById('recoveryEmail').value.trim();
+      document.getElementById('recoverySentTarget').textContent = target;
+      document.getElementById('forgotStep1').setAttribute('hidden', '');
+      document.getElementById('forgotStep2').removeAttribute('hidden');
+      showToast('Verification code sent to ' + target);
+    }
+
+    function handleResetPassword(e) {
+      e.preventDefault();
+      var target = document.getElementById('recoveryEmail').value.trim();
+      document.getElementById('loginId').value = target;
+      document.getElementById('loginPassword').value = document.getElementById('newPassword').value;
+      switchAuthView('signin');
+      showToast('Password updated. You can now sign in.');
+    }
+
+    function handleAgentRegister(e) {
+      e.preventDefault();
+      var name = document.getElementById('regName').value.trim();
+      var license = document.getElementById('regLicense').value.trim();
+      var carrier = document.getElementById('regCarrier').value;
+      document.getElementById('regSuccessSummary').textContent =
+        name + ' (' + license + ') is registered with ' + carrier + '. Your Agent Dashboard and assigned AI lead queue are ready.';
+      document.getElementById('registerForm').setAttribute('hidden', '');
+      document.getElementById('registerSuccess').removeAttribute('hidden');
+      showToast('Agent account created.');
+    }
+
+    function handleCustomerSignUp(e) {
+      e.preventDefault();
+      var name = document.getElementById('custName').value.trim();
+      var email = document.getElementById('custEmail').value.trim();
+      document.getElementById('custSuccessSummary').textContent =
+        'Welcome, ' + name + '. Your profile (' + email + ') is ready to save protection gap assessments and policy comparisons.';
+      document.getElementById('customerSignUpForm').setAttribute('hidden', '');
+      document.getElementById('customerSignUpSuccess').removeAttribute('hidden');
+      showToast('Customer account created.');
+    }
+
+    function showToast(msg) {
+      var el = document.getElementById('toastBanner');
+      document.getElementById('toastText').textContent = msg;
+      el.removeAttribute('hidden');
+      clearTimeout(window._t);
+      window._t = setTimeout(function () { el.setAttribute('hidden', ''); }, 3000);
+    }
+  </script>
+
+
+</body></html>

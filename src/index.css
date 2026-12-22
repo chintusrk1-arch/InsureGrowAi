@@ -1,0 +1,168 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cat-life: #445FE7;
+  --color-cat-health: #00B86C;
+  --color-cat-business: #E0B808;
+  --color-cat-disability: #DE2567;
+  --color-cat-property: #D53811;
+  --color-success: #006C47;
+  --color-warning: #B45309;
+  --color-info: #1D4ED8;
+
+  --color-light-primary: #03140D;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #172921;
+  --color-light-on-primary-container: #7D9186;
+  --color-light-secondary: #006C47;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #8AF5BE;
+  --color-light-on-secondary-container: #00714B;
+  --color-light-tertiary: #00093F;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #001873;
+  --color-light-on-tertiary-container: #6B82FF;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #F9F9F9;
+  --color-light-on-background: #1A1C1C;
+  --color-light-surface: #F9F9F9;
+  --color-light-surface-dim: #DADADA;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F3F3F4;
+  --color-light-surface-container: #EEEEEE;
+  --color-light-surface-container-high: #E8E8E8;
+  --color-light-surface-container-highest: #E2E2E2;
+  --color-light-on-surface: #1A1C1C;
+  --color-light-surface-variant: #DEE4DF;
+  --color-light-on-surface-variant: #424844;
+  --color-light-outline: #737874;
+  --color-light-outline-variant: #C2C8C3;
+  --color-light-inverse-surface: #2F3131;
+  --color-light-inverse-on-surface: #F0F1F1;
+  --color-light-inverse-primary: #B6CBBF;
+
+  --radius-none: 0px;
+  --radius-sm: 2px;
+  --radius-DEFAULT: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-full: 9999px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+  --spacing-page-margin: 24px;
+
+  --font-display: "Instrument Serif", Georgia, serif;
+  --font-headline: "Instrument Serif", Georgia, serif;
+  --font-title: "Inter", system-ui, -apple-system, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, sans-serif;
+  --font-label: "Inter", system-ui, -apple-system, sans-serif;
+
+  --text-display-lg: 48px;
+  --text-display-lg--line-height: 52px;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg-mobile: 32px;
+  --text-display-lg-mobile--line-height: 36px;
+  --text-display-lg-mobile--letter-spacing: -0.25px;
+  --text-headline-lg: 36px;
+  --text-headline-lg--line-height: 40px;
+  --text-headline-lg--letter-spacing: -0.25px;
+  --text-headline-lg-mobile: 28px;
+  --text-headline-lg-mobile--line-height: 32px;
+  --text-headline-md: 22px;
+  --text-headline-md--line-height: 28px;
+  --text-headline-md--letter-spacing: -0.25px;
+  --text-title-lg: 18px;
+  --text-title-lg--line-height: 24px;
+  --text-title-lg--letter-spacing: -0.15px;
+  --text-title-md: 15px;
+  --text-title-md--line-height: 22px;
+  --text-body-lg: 16px;
+  --text-body-lg--line-height: 24px;
+  --text-body-md: 14px;
+  --text-body-md--line-height: 21px;
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0.1px;
+  --text-label-md: 12px;
+  --text-label-md--line-height: 16px;
+  --text-label-md--letter-spacing: 0.4px;
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 14px;
+  --text-label-sm--letter-spacing: 0.6px;
+
+  --ease-state-change: ease-out;
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+  --ease-surface-exit: cubic-bezier(0.3, 0, 1, 1);
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.vertical-spine-text {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+}
+
+.bg-brand-canvas {
+  background-color: #F4F7F6;
+  background-image:
+    radial-gradient(at 0% 0%, rgba(0, 184, 108, 0.10) 0px, transparent 48%),
+    radial-gradient(at 100% 0%, rgba(68, 95, 231, 0.10) 0px, transparent 46%),
+    radial-gradient(at 100% 100%, rgba(222, 37, 103, 0.06) 0px, transparent 42%),
+    radial-gradient(at 0% 100%, rgba(224, 184, 8, 0.07) 0px, transparent 40%);
+}
+
+.bg-rainbow-stripe {
+  background-image: linear-gradient(90deg, #445FE7 0%, #00B86C 28%, #E0B808 55%, #DE2567 78%, #D53811 100%);
+}
+
+.bg-hero-wash {
+  background-image: linear-gradient(120deg, #EFFBF5 0%, #F4F7FF 52%, #FFF7F9 100%);
+}
+
+.bg-spine-customer {
+  background-image: linear-gradient(180deg, #006C47 0%, #0F766E 45%, #445FE7 100%);
+}
+
+.bg-spine-explorer {
+  background-image: linear-gradient(180deg, #445FE7 0%, #1D4ED8 48%, #00B86C 100%);
+}
+
+.bg-spine-agent {
+  background-image: linear-gradient(180deg, #006C47 0%, #00A86B 55%, #0F766E 100%);
+}
+
+.bg-spine-company {
+  background-image: linear-gradient(180deg, #1E3A8A 0%, #445FE7 55%, #0EA5E9 100%);
+}
+
+.bg-spine-super {
+  background-image: linear-gradient(180deg, #312E81 0%, #6D28D9 48%, #DE2567 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

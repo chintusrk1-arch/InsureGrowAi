@@ -1,0 +1,6 @@
+{
+  "name": "InsureGrow AI",
+  "description": "Intelligent insurance growth platform featuring an AI Protection Gap Finder, Policy Explorer, Role-Based Sign In, and Agent, Company Admin, and Super Admin dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

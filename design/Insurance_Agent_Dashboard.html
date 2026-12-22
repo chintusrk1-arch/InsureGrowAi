@@ -1,0 +1,452 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InsureGrow AI — Insurance Agent Dashboard</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f868cb7eb77eaaad===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'cat-life': '#445FE7',
+        'cat-health': '#00B86C',
+        'cat-business': '#E0B808',
+        'cat-disability': '#DE2567',
+        'cat-property': '#D53811',
+        'success': '#006C47',
+        'warning': '#B45309',
+        'info': '#1D4ED8',
+        'light-primary': '#03140D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#172921',
+        'light-on-primary-container': '#7D9186',
+        'light-secondary': '#006C47',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#8AF5BE',
+        'light-on-secondary-container': '#00714B',
+        'light-tertiary': '#00093F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#001873',
+        'light-on-tertiary-container': '#6B82FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F9F9',
+        'light-on-background': '#1A1C1C',
+        'light-surface': '#F9F9F9',
+        'light-surface-dim': '#DADADA',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F3F4',
+        'light-surface-container': '#EEEEEE',
+        'light-surface-container-high': '#E8E8E8',
+        'light-surface-container-highest': '#E2E2E2',
+        'light-on-surface': '#1A1C1C',
+        'light-surface-variant': '#DEE4DF',
+        'light-on-surface-variant': '#424844',
+        'light-outline': '#737874',
+        'light-outline-variant': '#C2C8C3',
+        'light-inverse-surface': '#2F3131',
+        'light-inverse-on-surface': '#F0F1F1',
+        'light-inverse-primary': '#B6CBBF',
+        'dark-primary': '#B6CBBF',
+        'dark-on-primary': '#22342C',
+        'dark-primary-container': '#172921',
+        'dark-on-primary-container': '#7D9186',
+        'dark-secondary': '#71DBA6',
+        'dark-on-secondary': '#003823',
+        'dark-secondary-container': '#34A373',
+        'dark-on-secondary-container': '#000703',
+        'dark-tertiary': '#BAC3FF',
+        'dark-on-tertiary': '#00208F',
+        'dark-tertiary-container': '#001873',
+        'dark-on-tertiary-container': '#6B82FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121414',
+        'dark-on-background': '#E2E2E2',
+        'dark-surface': '#121414',
+        'dark-surface-dim': '#121414',
+        'dark-surface-bright': '#37393A',
+        'dark-surface-container-lowest': '#0C0F0F',
+        'dark-surface-container-low': '#1A1C1C',
+        'dark-surface-container': '#1E2020',
+        'dark-surface-container-high': '#282A2B',
+        'dark-surface-container-highest': '#333535',
+        'dark-on-surface': '#E2E2E2',
+        'dark-surface-variant': '#424844',
+        'dark-on-surface-variant': '#C2C8C3',
+        'dark-outline': '#8C928E',
+        'dark-outline-variant': '#424844',
+        'dark-inverse-surface': '#E2E2E2',
+        'dark-inverse-on-surface': '#2F3131',
+        'dark-inverse-primary': '#4F6359',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Serif"', 'sans-serif'],
+        'headline': ['"Instrument Serif"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .vertical-spine-text { writing-mode: vertical-rl; transform: rotate(180deg); }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen flex flex-col lg:flex-row bg-light-surface pb-24">
+
+    <!-- Left Architectural Spine -->
+    <aside class="hidden lg:flex lg:w-14 shrink-0 flex-col items-center justify-between py-gutter-lg border-r border-light-outline-variant bg-light-surface-container-lowest min-h-screen sticky top-0">
+      <div class="flex flex-col items-center gap-gutter-md">
+        <div class="w-8 h-8 bg-light-primary text-light-on-primary flex items-center justify-center rounded-sm">
+          <span class="material-symbols-outlined text-[18px]">shield_with_heart</span>
+        </div>
+        <span class="w-1 h-1 bg-light-primary"></span>
+      </div>
+      <div class="vertical-spine-text font-label text-label-sm text-light-on-surface-variant tracking-widest uppercase select-none">
+        INSUREGROW AI · AGENT WORKSPACE · AGT-03
+      </div>
+      <span class="w-1 h-1 bg-light-outline-variant"></span>
+    </aside>
+
+    <div class="flex-1 flex flex-col min-w-0">
+
+      <!-- Top Header -->
+      <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl h-16 flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-xs sm:gap-gutter-sm min-w-0">
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface whitespace-nowrap">InsureGrow AI</span>
+            <span class="px-gutter-xs sm:px-gutter-sm py-gutter-xs bg-light-secondary-container text-light-on-secondary-container rounded-sm font-label text-label-sm uppercase tracking-wider whitespace-nowrap">Agent</span>
+          </div>
+
+          <nav aria-label="Agent Navigation" class="hidden md:flex items-center gap-gutter-xs">
+            <a href="#pipeline" class="px-gutter-md py-gutter-xs bg-light-primary text-light-on-primary rounded-sm font-label text-label-md">Assigned Leads</a>
+            <a href="#callbacks" class="px-gutter-md py-gutter-xs text-light-on-surface-variant hover:bg-light-surface-container-low rounded-sm font-label text-label-md">Callback Queue</a>
+          </nav>
+
+          <div class="flex items-center gap-gutter-sm shrink-0">
+            <span class="hidden sm:inline font-label text-label-sm text-light-on-surface-variant">Elena Rostova · Lic #482910</span>
+            <button type="button" onclick="openRoleModal()" class="inline-flex items-center gap-gutter-xs px-gutter-sm sm:px-gutter-md py-gutter-xs bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary rounded-sm font-label text-label-md whitespace-nowrap">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">swap_horiz</span>
+              <span>Switch Role</span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main id="pipeline" class="flex-1 max-w-7xl w-full mx-auto px-gutter-md md:px-gutter-xl py-gutter-xl flex flex-col gap-gutter-xl">
+
+        <!-- Title & Top Metrics -->
+        <section class="flex flex-col gap-gutter-md">
+          <div>
+            <span class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider">CONVERSION PIPELINE</span>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">Assigned Leads &amp; Gap Conversions</h1>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md items-stretch">
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider">ASSIGNED LEADS</span>
+              <span class="font-headline text-headline-lg text-light-on-surface tabular-nums">24</span>
+              <span class="font-body text-body-md text-light-secondary">6 new AI Gap assessments today</span>
+            </article>
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider">PENDING CALLBACKS</span>
+              <span class="font-headline text-headline-lg text-light-on-surface tabular-nums">7</span>
+              <span class="font-body text-body-md text-light-on-surface-variant">3 high-intent policy requests</span>
+            </article>
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider">CONVERSION RATE</span>
+              <span class="font-headline text-headline-lg text-light-secondary tabular-nums">31.4%</span>
+              <span class="font-body text-body-md text-light-on-surface-variant">+6.2% vs. last 30 days</span>
+            </article>
+            <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider">BOUND MONTHLY PREMIUM</span>
+              <span class="font-headline text-headline-lg text-light-on-surface tabular-nums">$18,420</span>
+              <span class="font-body text-body-md text-light-on-surface-variant">Across 19 converted households</span>
+            </article>
+          </div>
+        </section>
+
+        <!-- Split Workspace: Lead Table (8 cols) + Active Lead Inspector (4 cols) -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+          <!-- Lead Table -->
+          <div class="lg:col-span-8 bg-light-surface-container-lowest border border-light-outline-variant rounded-sm overflow-hidden">
+            <div class="p-gutter-lg border-b border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm bg-light-surface-container-low">
+              <h2 class="font-title text-title-lg text-light-on-surface">Qualified Lead Queue</h2>
+              <div class="flex flex-wrap gap-gutter-xs">
+                <button type="button" onclick="filterLeads(&#39;all&#39;)" class="px-gutter-sm py-gutter-xs bg-light-primary text-light-on-primary rounded-sm font-label text-label-sm">All</button>
+                <button type="button" onclick="filterLeads(&#39;Callback Requested&#39;)" class="px-gutter-sm py-gutter-xs bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-label text-label-sm">Callbacks</button>
+                <button type="button" onclick="filterLeads(&#39;New AI Lead&#39;)" class="px-gutter-sm py-gutter-xs bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-label text-label-sm">New AI Leads</button>
+              </div>
+            </div>
+
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse">
+                <thead>
+                  <tr class="border-b border-light-outline-variant bg-light-surface font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider">
+                    <th class="py-gutter-sm px-gutter-md">Prospect</th>
+                    <th class="py-gutter-sm px-gutter-md">Est. Gap</th>
+                    <th class="py-gutter-sm px-gutter-md">Budget</th>
+                    <th class="py-gutter-sm px-gutter-md">Status</th>
+                    <th class="py-gutter-sm px-gutter-md text-right">Action</th>
+                  </tr>
+                </thead>
+                <tbody id="leadTableBody" class="divide-y divide-light-outline-variant font-body text-body-md"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Active Lead Inspector -->
+          <aside id="callbacks" class="lg:col-span-4 bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
+            <header class="border-b border-light-outline-variant pb-gutter-sm">
+              <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider">SELECTED LEAD BRIEF</span>
+              <h3 id="insName" class="font-title text-title-lg text-light-on-surface">Maya Lin-Carter</h3>
+              <p id="insMeta" class="font-body text-body-md text-light-on-surface-variant">Architecture Studio Owner · Age 37</p>
+            </header>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex justify-between py-gutter-xs border-b border-dashed border-light-outline-variant">
+                <span class="font-body text-body-md text-light-on-surface-variant">Protection Gap (Est.)</span>
+                <span id="insGap" class="font-title text-title-md text-light-error tabular-nums">$886,000</span>
+              </div>
+              <div class="flex justify-between py-gutter-xs border-b border-dashed border-light-outline-variant">
+                <span class="font-body text-body-md text-light-on-surface-variant">Target Budget</span>
+                <span id="insBudget" class="font-title text-title-md text-light-on-surface tabular-nums">$220/mo</span>
+              </div>
+              <div class="flex justify-between py-gutter-xs">
+                <span class="font-body text-body-md text-light-on-surface-variant">Matched Interest</span>
+                <span id="insInterest" class="font-label text-label-md text-light-on-surface">Term Life, Key-Person</span>
+              </div>
+            </div>
+
+            <div class="p-gutter-md bg-light-surface-container-low border border-light-outline-variant rounded-sm">
+              <span class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider">AI ADVISOR NOTE</span>
+              <p id="insNote" class="font-body text-body-md text-light-on-surface mt-gutter-xs">
+                Requested callback on Horizon Term Life 20 ($68/mo). Asked about 90-day disability waiting periods.
+              </p>
+            </div>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <button type="button" onclick="openCallModal()" class="w-full py-gutter-sm bg-light-primary text-light-on-primary rounded-sm font-label text-label-md">Log Customer Call</button>
+              <button type="button" onclick="logAction(&#39;Proposal sent to &#39; + document.getElementById(&#39;insName&#39;).textContent)" class="w-full py-gutter-sm bg-light-surface-container-low border border-light-outline-variant rounded-sm font-label text-label-md">Send Policy Proposal</button>
+              <button type="button" onclick="markConverted()" class="w-full py-gutter-sm bg-light-secondary text-light-on-secondary rounded-sm font-label text-label-md">Mark Converted Policy</button>
+            </div>
+          </aside>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Role Modal -->
+  <div id="roleModal" hidden class="fixed inset-0 z-50 flex items-center justify-center p-gutter-md bg-light-primary/40">
+    <div class="w-full max-w-lg bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
+      <header class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+        <h2 class="font-headline text-headline-md text-light-on-surface">Select InsureGrow AI Portal</h2>
+        <button type="button" onclick="closeRoleModal()" aria-label="Close" class="w-8 h-8 border border-light-outline-variant rounded-sm flex items-center justify-center"><span class="material-symbols-outlined text-[18px]">close</span></button>
+      </header>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+        <a href="../customer-portal-gap-finder/CustomerPortalGapFinder.html" class="p-gutter-md border border-light-outline-variant hover:border-light-primary rounded-sm"><div class="font-title text-title-md">Customer Portal</div><div class="font-body text-body-md text-light-on-surface-variant">Gap Finder &amp; AI Advisor</div></a>
+        <a href="../agent-dashboard/AgentDashboard.html" class="p-gutter-md border border-light-primary bg-light-surface-container-low rounded-sm"><div class="font-title text-title-md">Insurance Agent</div><div class="font-body text-body-md text-light-on-surface-variant">Active · Lead pipeline</div></a>
+        <a href="../company-admin-dashboard/CompanyAdminDashboard.html" class="p-gutter-md border border-light-outline-variant hover:border-light-primary rounded-sm"><div class="font-title text-title-md">Company Admin</div><div class="font-body text-body-md text-light-on-surface-variant">Carrier metrics &amp; agents</div></a>
+        <a href="../super-admin-dashboard/SuperAdminDashboard.html" class="p-gutter-md border border-light-outline-variant hover:border-light-primary rounded-sm"><div class="font-title text-title-md">Super Admin</div><div class="font-body text-body-md text-light-on-surface-variant">Platform governance</div></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Call Log Modal -->
+  <div id="callLogModal" hidden class="fixed inset-0 z-50 flex items-center justify-center p-gutter-md bg-light-primary/40">
+    <div class="w-full max-w-lg bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-md relative">
+      <span aria-hidden="true" class="w-1 h-1 bg-light-primary absolute top-2 left-2"></span>
+      <span aria-hidden="true" class="w-1 h-1 bg-light-primary absolute top-2 right-2"></span>
+      <header class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+        <div>
+          <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider">CUSTOMER CONTACT LOG</span>
+          <h2 id="callModalProspect" class="font-headline text-headline-md text-light-on-surface">Log Call — Maya Lin-Carter</h2>
+        </div>
+        <button type="button" onclick="closeCallModal()" aria-label="Close call log modal" class="w-8 h-8 border border-light-outline-variant rounded-sm flex items-center justify-center hover:border-light-primary">
+          <span class="material-symbols-outlined text-[18px]">close</span>
+        </button>
+      </header>
+
+      <form onsubmit="handleSaveCallLog(event)" class="flex flex-col gap-gutter-md">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface">Call Outcome</span>
+            <select id="callOutcome" class="w-full px-gutter-md py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option value="Spoke — Interested">Spoke — Interested</option>
+              <option value="Follow-Up Scheduled">Follow-Up Scheduled</option>
+              <option value="Left Voicemail">Left Voicemail</option>
+              <option value="Proposal Sent">Proposal Sent</option>
+              <option value="Converted">Policy Bound (Converted)</option>
+            </select>
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface">Next Follow-Up</span>
+            <input id="callFollowUp" type="text" value="Tomorrow · 10:30 AM" class="w-full px-gutter-md py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+        </div>
+
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-light-on-surface">Call Summary &amp; Coverage Notes</span>
+          <textarea id="callNotes" rows="3" required placeholder="e.g. Confirmed $886k gap estimate; sending 20-year term + disability rider comparison." class="w-full px-gutter-md py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary"></textarea>
+        </label>
+
+        <div class="flex items-center justify-end gap-gutter-sm pt-gutter-xs">
+          <button type="button" onclick="closeCallModal()" class="px-gutter-md py-gutter-sm bg-light-surface-container-low border border-light-outline-variant rounded-sm font-label text-label-md text-light-on-surface">Cancel</button>
+          <button type="submit" class="px-gutter-lg py-gutter-sm bg-light-primary text-light-on-primary rounded-sm font-label text-label-md hover:bg-light-primary-container">Save Call Log</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div id="toastBanner" hidden role="status" class="fixed bottom-6 right-6 z-50 bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm rounded-sm flex items-center gap-gutter-sm">
+    <span class="material-symbols-outlined text-[18px]">check_circle</span>
+    <span id="toastText" class="font-label text-label-md"></span>
+  </div>
+
+  <script>
+    var leads = [
+      { id: 'l1', name: 'Maya Lin-Carter', meta: 'Architecture Studio Owner · Age 37', gap: '$886,000', budget: '$220/mo', interest: 'Term Life, Key-Person', status: 'Callback Requested', note: 'Requested callback on Horizon Term Life 20 ($68/mo). Asked about 90-day disability waiting periods.' },
+      { id: 'l2', name: 'Devon Brooks', meta: 'Pediatric Physical Therapist · Age 34', gap: '$610,000', budget: '$165/mo', interest: 'Own-Occupation Disability', status: 'New AI Lead', note: 'Completed AI Protection Gap Finder with 2 dependents and $3,800/mo household expenses.' },
+      { id: 'l3', name: 'Priya Nair', meta: 'SaaS Operations Lead · Age 41', gap: '$450,000', budget: '$190/mo', interest: 'Family Health PPO, Life', status: 'Proposal Sent', note: 'Reviewing Pacific Crest PPO Family alongside Summit Whole Life Legacy quote.' },
+      { id: 'l4', name: 'Carlos Mendez', meta: 'Commercial Bakery Owner · Age 46', gap: '$720,000', budget: '$260/mo', interest: 'Commercial Property, Life', status: 'Callback Requested', note: 'Needs Beacon Studio & Equipment quote plus key-person coverage for head baker.' }
+    ];
+    var activeFilter = 'all';
+    var selectedLeadId = 'l1';
+
+    function renderLeads() {
+      var tbody = document.getElementById('leadTableBody');
+      tbody.innerHTML = '';
+      leads.filter(function (l) { return activeFilter === 'all' || l.status === activeFilter; }).forEach(function (l) {
+        var tr = document.createElement('tr');
+        tr.className = l.id === selectedLeadId ? 'bg-light-surface-container-low' : 'hover:bg-light-surface';
+        tr.innerHTML =
+          '<td class="py-gutter-md px-gutter-md"><div class="font-title text-title-md text-light-on-surface">' + l.name + '</div><div class="font-label text-label-sm text-light-on-surface-variant">' + l.interest + '</div></td>' +
+          '<td class="py-gutter-md px-gutter-md tabular-nums font-title text-title-md text-light-error">' + l.gap + '</td>' +
+          '<td class="py-gutter-md px-gutter-md tabular-nums">' + l.budget + '</td>' +
+          '<td class="py-gutter-md px-gutter-md"><span class="px-gutter-sm py-gutter-xs bg-light-secondary-container text-light-on-secondary-container rounded-sm font-label text-label-sm">' + l.status + '</span></td>' +
+          '<td class="py-gutter-md px-gutter-md text-right"><button type="button" onclick="selectLead(\'' + l.id + '\')" class="px-gutter-sm py-gutter-xs border border-light-outline-variant rounded-sm font-label text-label-sm hover:border-light-primary">Inspect</button></td>';
+        tbody.appendChild(tr);
+      });
+    }
+
+    function selectLead(id) {
+      selectedLeadId = id;
+      var l = leads.find(function (x) { return x.id === id; });
+      document.getElementById('insName').textContent = l.name;
+      document.getElementById('insMeta').textContent = l.meta;
+      document.getElementById('insGap').textContent = l.gap;
+      document.getElementById('insBudget').textContent = l.budget;
+      document.getElementById('insInterest').textContent = l.interest;
+      document.getElementById('insNote').textContent = l.note;
+      renderLeads();
+    }
+
+    function filterLeads(f) { activeFilter = f; renderLeads(); }
+    function markConverted() {
+      var l = leads.find(function (x) { return x.id === selectedLeadId; });
+      l.status = 'Converted';
+      renderLeads();
+      logAction(l.name + ' marked as Converted.');
+    }
+    function logAction(msg) {
+      var el = document.getElementById('toastBanner');
+      document.getElementById('toastText').textContent = msg;
+      el.removeAttribute('hidden');
+      clearTimeout(window._t);
+      window._t = setTimeout(function () { el.setAttribute('hidden', ''); }, 3000);
+    }
+    function openRoleModal() { document.getElementById('roleModal').removeAttribute('hidden'); }
+    function closeRoleModal() { document.getElementById('roleModal').setAttribute('hidden', ''); }
+    function openCallModal() {
+      var l = leads.find(function (x) { return x.id === selectedLeadId; });
+      document.getElementById('callModalProspect').textContent = 'Log Call — ' + l.name;
+      document.getElementById('callNotes').value = '';
+      document.getElementById('callLogModal').removeAttribute('hidden');
+    }
+    function closeCallModal() { document.getElementById('callLogModal').setAttribute('hidden', ''); }
+    function handleSaveCallLog(e) {
+      e.preventDefault();
+      var l = leads.find(function (x) { return x.id === selectedLeadId; });
+      var outcome = document.getElementById('callOutcome').value;
+      var followUp = document.getElementById('callFollowUp').value.trim();
+      var notes = document.getElementById('callNotes').value.trim();
+      l.note = outcome + ' (' + followUp + '): ' + notes;
+      if (outcome === 'Converted' || outcome === 'Proposal Sent') {
+        l.status = outcome;
+      }
+      document.getElementById('insNote').textContent = l.note;
+      renderLeads();
+      closeCallModal();
+      logAction('Call logged for ' + l.name + ' (' + outcome + ').');
+    }
+    renderLeads();
+  </script>
+
+
+</body></html>

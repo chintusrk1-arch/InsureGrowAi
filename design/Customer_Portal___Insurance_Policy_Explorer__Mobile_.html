@@ -1,0 +1,445 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InsureGrow AI — Insurance Policy Explorer (Mobile)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f868cb7eb77eaaad===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'cat-life': '#445FE7',
+        'cat-health': '#00B86C',
+        'cat-business': '#E0B808',
+        'cat-disability': '#DE2567',
+        'cat-property': '#D53811',
+        'success': '#006C47',
+        'warning': '#B45309',
+        'info': '#1D4ED8',
+        'light-primary': '#03140D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#172921',
+        'light-on-primary-container': '#7D9186',
+        'light-secondary': '#006C47',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#8AF5BE',
+        'light-on-secondary-container': '#00714B',
+        'light-tertiary': '#00093F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#001873',
+        'light-on-tertiary-container': '#6B82FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F9F9',
+        'light-on-background': '#1A1C1C',
+        'light-surface': '#F9F9F9',
+        'light-surface-dim': '#DADADA',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F3F4',
+        'light-surface-container': '#EEEEEE',
+        'light-surface-container-high': '#E8E8E8',
+        'light-surface-container-highest': '#E2E2E2',
+        'light-on-surface': '#1A1C1C',
+        'light-surface-variant': '#DEE4DF',
+        'light-on-surface-variant': '#424844',
+        'light-outline': '#737874',
+        'light-outline-variant': '#C2C8C3',
+        'light-inverse-surface': '#2F3131',
+        'light-inverse-on-surface': '#F0F1F1',
+        'light-inverse-primary': '#B6CBBF',
+        'dark-primary': '#B6CBBF',
+        'dark-on-primary': '#22342C',
+        'dark-primary-container': '#172921',
+        'dark-on-primary-container': '#7D9186',
+        'dark-secondary': '#71DBA6',
+        'dark-on-secondary': '#003823',
+        'dark-secondary-container': '#34A373',
+        'dark-on-secondary-container': '#000703',
+        'dark-tertiary': '#BAC3FF',
+        'dark-on-tertiary': '#00208F',
+        'dark-tertiary-container': '#001873',
+        'dark-on-tertiary-container': '#6B82FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121414',
+        'dark-on-background': '#E2E2E2',
+        'dark-surface': '#121414',
+        'dark-surface-dim': '#121414',
+        'dark-surface-bright': '#37393A',
+        'dark-surface-container-lowest': '#0C0F0F',
+        'dark-surface-container-low': '#1A1C1C',
+        'dark-surface-container': '#1E2020',
+        'dark-surface-container-high': '#282A2B',
+        'dark-surface-container-highest': '#333535',
+        'dark-on-surface': '#E2E2E2',
+        'dark-surface-variant': '#424844',
+        'dark-on-surface-variant': '#C2C8C3',
+        'dark-outline': '#8C928E',
+        'dark-outline-variant': '#424844',
+        'dark-inverse-surface': '#E2E2E2',
+        'dark-inverse-on-surface': '#2F3131',
+        'dark-inverse-primary': '#4F6359',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Serif"', 'sans-serif'],
+        'headline': ['"Instrument Serif"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen flex flex-col bg-light-surface pb-24">
+
+    <!-- Compact Mobile Header -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="px-gutter-md h-14 flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-xs min-w-0">
+          <span class="w-7 h-7 bg-light-primary text-light-on-primary flex items-center justify-center rounded-sm shrink-0">
+            <span class="material-symbols-outlined text-[16px]">shield_with_heart</span>
+          </span>
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface whitespace-nowrap">InsureGrow AI</span>
+        </div>
+
+        <button type="button" onclick="openRoleModal()" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs bg-light-surface-container-lowest text-light-on-surface rounded-sm border border-light-outline-variant hover:border-light-primary font-label text-label-sm whitespace-nowrap shrink-0">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">badge</span>
+          <span>Sign In</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Header & Search/Filter Controls -->
+    <section class="border-b border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider">PARTICIPATING INSURERS · TRANSPARENT TERMS</span>
+        <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile text-light-on-surface text-balance">
+          Insurance Policy Explorer
+        </h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+          Search, filter, and compare participating carrier policies with benefits, exclusions, and claims upfront.
+        </p>
+      </div>
+
+      <!-- Search + Budget -->
+      <div class="flex flex-col gap-gutter-sm">
+        <div class="relative flex items-center">
+          <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">search</span>
+          <input id="searchInput" type="search" oninput="filterPolicies()" placeholder="Search policy, insurer, or benefit..." class="w-full pl-9 pr-gutter-md py-gutter-sm bg-light-surface-container-low border border-light-outline-variant rounded-sm font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        </div>
+
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <select id="budgetFilter" onchange="filterPolicies()" aria-label="Max monthly premium" class="flex-1 px-gutter-sm py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-sm font-label text-label-sm">
+            <option value="999">Any monthly premium</option>
+            <option value="75">Up to $75/mo</option>
+            <option value="120">Up to $120/mo</option>
+            <option value="200">Up to $200/mo</option>
+          </select>
+          <button type="button" id="compareBtn" onclick="openCompareModal()" disabled class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs bg-light-primary text-light-on-primary rounded-sm font-label text-label-sm disabled:opacity-50 disabled:cursor-not-allowed whitespace-nowrap">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">compare_arrows</span>
+            <span>Compare (<span id="compareCount">0</span>)</span>
+          </button>
+        </div>
+
+        <!-- Category Chips -->
+        <div class="flex flex-wrap gap-gutter-xs">
+          <button type="button" onclick="setCatFilter(&#39;all&#39;, this)" class="cat-btn px-gutter-sm py-gutter-xs bg-light-primary text-light-on-primary rounded-sm font-label text-label-sm">All</button>
+          <button type="button" onclick="setCatFilter(&#39;Life&#39;, this)" class="cat-btn px-gutter-sm py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-sm font-label text-label-sm inline-flex items-center gap-gutter-xs">
+            <span class="w-2 h-2 rounded-full bg-cat-life"></span>Life
+          </button>
+          <button type="button" onclick="setCatFilter(&#39;Health&#39;, this)" class="cat-btn px-gutter-sm py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-sm font-label text-label-sm inline-flex items-center gap-gutter-xs">
+            <span class="w-2 h-2 rounded-full bg-cat-health"></span>Health
+          </button>
+          <button type="button" onclick="setCatFilter(&#39;Business&#39;, this)" class="cat-btn px-gutter-sm py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-sm font-label text-label-sm inline-flex items-center gap-gutter-xs">
+            <span class="w-2 h-2 rounded-full bg-cat-business"></span>Business
+          </button>
+          <button type="button" onclick="setCatFilter(&#39;Disability&#39;, this)" class="cat-btn px-gutter-sm py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-sm font-label text-label-sm inline-flex items-center gap-gutter-xs">
+            <span class="w-2 h-2 rounded-full bg-cat-disability"></span>Disability
+          </button>
+          <button type="button" onclick="setCatFilter(&#39;Property&#39;, this)" class="cat-btn px-gutter-sm py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-sm font-label text-label-sm inline-flex items-center gap-gutter-xs">
+            <span class="w-2 h-2 rounded-full bg-cat-property"></span>Property
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Policy List -->
+    <main id="explorer" class="flex-1 w-full px-gutter-md py-gutter-lg">
+      <div id="policyGrid" class="flex flex-col gap-gutter-md"></div>
+    </main>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav aria-label="Mobile Customer Navigation" class="fixed bottom-0 inset-x-0 z-30 bg-light-surface-container-lowest border-t border-light-outline-variant h-16 px-gutter-sm grid grid-cols-3 gap-gutter-xs items-center">
+      <a href="../customer-portal-gap-finder-mobile/CustomerPortalGapFinderMobile.html" class="flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">calculate</span>
+        <span>Gap Finder</span>
+      </a>
+      <a href="#explorer" class="flex flex-col items-center justify-center gap-0.5 text-light-primary font-label text-label-sm">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">verified_user</span>
+        <span>Policies</span>
+      </a>
+      <button type="button" onclick="openRoleModal()" class="flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">swap_horiz</span>
+        <span>Portals</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Policy Detail Modal -->
+  <div id="policyModal" hidden class="fixed inset-0 z-50 flex items-center justify-center p-gutter-md bg-light-primary/40">
+    <div class="w-full max-w-md bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
+      <header class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+        <div>
+          <span id="pmCompany" class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider"></span>
+          <h2 id="pmTitle" class="font-headline text-headline-md text-light-on-surface"></h2>
+        </div>
+        <button type="button" onclick="closePolicyModal()" aria-label="Close details" class="w-8 h-8 border border-light-outline-variant rounded-sm flex items-center justify-center">
+          <span class="material-symbols-outlined text-[18px]">close</span>
+        </button>
+      </header>
+      <div id="pmBody" class="flex flex-col gap-gutter-xs"></div>
+      <footer class="pt-gutter-sm border-t border-light-outline-variant flex justify-end gap-gutter-sm">
+        <button type="button" onclick="closePolicyModal()" class="px-gutter-md py-gutter-xs border border-light-outline-variant rounded-sm font-label text-label-md">Close</button>
+        <button type="button" onclick="requestCallback(document.getElementById(&#39;pmTitle&#39;).textContent); closePolicyModal();" class="px-gutter-md py-gutter-xs bg-light-primary text-light-on-primary rounded-sm font-label text-label-md">Request Callback</button>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Side-by-Side Comparison Modal -->
+  <div id="compareModal" hidden class="fixed inset-0 z-50 flex items-center justify-center p-gutter-md bg-light-primary/40">
+    <div class="w-full max-w-md bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-md max-h-[85vh] overflow-y-auto">
+      <header class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+        <div>
+          <span class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider">SIDE-BY-SIDE COMPARISON</span>
+          <h2 class="font-headline text-headline-md text-light-on-surface">Selected Policies</h2>
+        </div>
+        <button type="button" onclick="closeCompareModal()" aria-label="Close comparison" class="w-8 h-8 border border-light-outline-variant rounded-sm flex items-center justify-center">
+          <span class="material-symbols-outlined text-[18px]">close</span>
+        </button>
+      </header>
+      <div id="compareTableWrap" class="overflow-x-auto"></div>
+    </div>
+  </div>
+
+  <!-- Role Modal -->
+  <div id="roleModal" hidden class="fixed inset-0 z-50 flex items-center justify-center p-gutter-md bg-light-primary/40">
+    <div class="w-full max-w-md bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
+      <header class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+        <h2 class="font-headline text-headline-md text-light-on-surface">Select InsureGrow AI Portal</h2>
+        <button type="button" onclick="closeRoleModal()" aria-label="Close" class="w-8 h-8 border border-light-outline-variant rounded-sm flex items-center justify-center"><span class="material-symbols-outlined text-[18px]">close</span></button>
+      </header>
+      <div class="grid grid-cols-1 gap-gutter-xs">
+        <a href="../auth-signin/RoleSignIn.html" class="p-gutter-sm border border-light-outline-variant hover:border-light-primary rounded-sm flex items-center justify-between">
+          <div><div class="font-title text-title-md">Role-Based Sign In</div><div class="font-body text-body-md text-light-on-surface-variant">Agent, Admin &amp; Customer MFA login</div></div>
+          <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant">arrow_forward</span>
+        </a>
+        <a href="../customer-portal-gap-finder-mobile/CustomerPortalGapFinderMobile.html" class="p-gutter-sm border border-light-outline-variant hover:border-light-primary rounded-sm"><div class="font-title text-title-md">Gap Finder (Mobile)</div><div class="font-body text-body-md text-light-on-surface-variant">Protection assessment &amp; AI Advisor</div></a>
+        <a href="../agent-dashboard-mobile/AgentDashboardMobile.html" class="p-gutter-sm border border-light-outline-variant hover:border-light-primary rounded-sm"><div class="font-title text-title-md">Agent Dashboard (Mobile)</div><div class="font-body text-body-md text-light-on-surface-variant">Assigned leads &amp; callbacks</div></a>
+        <a href="../company-admin-dashboard-mobile/CompanyAdminDashboardMobile.html" class="p-gutter-sm border border-light-outline-variant hover:border-light-primary rounded-sm"><div class="font-title text-title-md">Company Admin (Mobile)</div><div class="font-body text-body-md text-light-on-surface-variant">Carrier telemetry &amp; agents</div></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toastBanner" hidden role="status" class="fixed bottom-20 inset-x-4 z-50 bg-light-primary text-light-on-primary px-gutter-md py-gutter-sm rounded-sm flex items-center gap-gutter-sm">
+    <span class="material-symbols-outlined text-[18px] shrink-0">check_circle</span>
+    <span id="toastText" class="font-label text-label-md"></span>
+  </div>
+
+  <script>
+    var policies = [
+      { id: 'p1', name: 'Horizon Term Life 20', company: 'Northstar Assurance Co.', category: 'Life', dot: 'bg-cat-life', coverage: '$900,000', premium: 68, duration: '20 Years', benefits: 'Death benefit, terminal illness advance, business loan rider', exclusions: '2-year contestability; undisclosed hazardous sports', eligibility: 'Ages 20–65, standard medical check', claims: 'Digital filing · 5-day target payout' },
+      { id: 'p2', name: 'Founders Shield Key-Person', company: 'Alder & Cedar Mutual', category: 'Business', dot: 'bg-cat-business', coverage: '$350,000', premium: 74, duration: '10 Years', benefits: 'Payroll continuity, lease & credit line protection', exclusions: 'Pre-existing chronic illness in first 12 months', eligibility: 'Registered business operating 12+ months', claims: 'Dedicated commercial concierge' },
+      { id: 'p3', name: 'SteadyPay Own-Occupation', company: 'Harborline Benefits', category: 'Disability', dot: 'bg-cat-disability', coverage: '$5,000/mo', premium: 69, duration: 'To Age 65', benefits: 'Own-occupation income replacement + partial residual', exclusions: '90-day waiting period; undisclosed spine history', eligibility: 'Full-time earners ages 21–60', claims: 'Monthly direct deposit after 90-day wait' },
+      { id: 'p4', name: 'Pacific Crest PPO Family', company: 'Pacific Crest Health', category: 'Health', dot: 'bg-cat-health', coverage: '$2,000,000/yr', premium: 185, duration: 'Annual Renewable', benefits: 'Hospitalization, specialist network, preventive & telehealth', exclusions: 'Cosmetic procedures; 30-day illness wait', eligibility: 'Individuals & families under 65', claims: 'Cashless network billing' },
+      { id: 'p5', name: 'Beacon Studio & Equipment', company: 'Beacon Commercial', category: 'Property', dot: 'bg-cat-property', coverage: '$250,000', premium: 58, duration: '12 Months', benefits: 'Office equipment, fire, theft & general liability', exclusions: 'Flooding without rider; intentional damage', eligibility: 'Small offices & design studios', claims: '48-hour adjuster assignment' },
+      { id: 'p6', name: 'Summit Whole Life Legacy', company: 'Summit Family Life', category: 'Life', dot: 'bg-cat-life', coverage: '$500,000', premium: 162, duration: 'Lifetime', benefits: 'Permanent death benefit + guaranteed cash value growth', exclusions: '2-year suicide/contestability clause', eligibility: 'Ages 18–70', claims: '24/7 beneficiary support' }
+    ];
+
+    var activeCat = 'all';
+    var selectedCompare = [];
+
+    function renderPolicies() {
+      var q = document.getElementById('searchInput').value.toLowerCase();
+      var maxP = parseInt(document.getElementById('budgetFilter').value, 10);
+      var grid = document.getElementById('policyGrid');
+      grid.innerHTML = '';
+
+      var filtered = policies.filter(function (p) {
+        var matchCat = activeCat === 'all' || p.category === activeCat;
+        var matchP = p.premium <= maxP;
+        var matchQ = !q || p.name.toLowerCase().indexOf(q) !== -1 || p.company.toLowerCase().indexOf(q) !== -1 || p.benefits.toLowerCase().indexOf(q) !== -1;
+        return matchCat && matchP && matchQ;
+      });
+
+      filtered.forEach(function (p) {
+        var isChecked = selectedCompare.indexOf(p.id) !== -1;
+        var card = document.createElement('article');
+        card.className = 'bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-md flex flex-col gap-gutter-sm';
+        card.innerHTML =
+          '<header class="flex items-center justify-between gap-gutter-sm">' +
+            '<div><h3 class="font-title text-title-lg text-light-on-surface">' + p.name + '</h3>' +
+            '<p class="font-label text-label-sm text-light-on-surface-variant">' + p.company + '</p></div>' +
+            '<span class="w-2.5 h-2.5 rounded-full ' + p.dot + ' shrink-0"></span>' +
+          '</header>' +
+          '<div class="flex items-baseline justify-between py-gutter-xs border-y border-dashed border-light-outline-variant">' +
+            '<span class="font-title text-title-md text-light-on-surface tabular-nums">' + p.coverage + '</span>' +
+            '<span class="font-label text-label-md text-light-secondary tabular-nums">$' + p.premium + '/mo · ' + p.duration + '</span>' +
+          '</div>' +
+          '<div class="flex flex-col gap-gutter-xs font-body text-body-md text-light-on-surface-variant">' +
+            '<p><strong class="text-light-on-surface font-medium">Benefits:</strong> ' + p.benefits + '</p>' +
+            '<p><strong class="text-light-on-surface font-medium">Exclusions:</strong> ' + p.exclusions + '</p>' +
+          '</div>' +
+          '<div class="flex flex-col gap-gutter-sm pt-gutter-xs border-t border-light-outline-variant">' +
+            '<label class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-on-surface-variant cursor-pointer">' +
+              '<input type="checkbox" ' + (isChecked ? 'checked' : '') + ' onchange="toggleCompare(\'' + p.id + '\')" class="rounded-sm text-light-primary focus:ring-light-primary">' +
+              '<span>Select to compare</span>' +
+            '</label>' +
+            '<footer class="flex items-center gap-gutter-xs">' +
+              '<button type="button" onclick="openPolicyModal(\'' + p.id + '\')" class="flex-1 px-gutter-sm py-gutter-xs bg-light-primary text-light-on-primary rounded-sm font-label text-label-sm">View Details</button>' +
+              '<button type="button" onclick="requestCallback(\'' + p.name + '\')" class="flex-1 px-gutter-sm py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-sm font-label text-label-sm">Request Callback</button>' +
+            '</footer>' +
+          '</div>';
+        grid.appendChild(card);
+      });
+    }
+
+    function setCatFilter(cat, btn) {
+      activeCat = cat;
+      document.querySelectorAll('.cat-btn').forEach(function (b) {
+        b.className = 'cat-btn px-gutter-sm py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-sm font-label text-label-sm inline-flex items-center gap-gutter-xs';
+      });
+      btn.className = 'cat-btn px-gutter-sm py-gutter-xs bg-light-primary text-light-on-primary rounded-sm font-label text-label-sm inline-flex items-center gap-gutter-xs';
+      renderPolicies();
+    }
+
+    function filterPolicies() { renderPolicies(); }
+
+    function toggleCompare(id) {
+      var idx = selectedCompare.indexOf(id);
+      if (idx === -1) {
+        if (selectedCompare.length >= 3) { showToast('Compare up to 3 policies at once.'); renderPolicies(); return; }
+        selectedCompare.push(id);
+      } else {
+        selectedCompare.splice(idx, 1);
+      }
+      document.getElementById('compareCount').textContent = selectedCompare.length;
+      document.getElementById('compareBtn').disabled = selectedCompare.length < 2;
+    }
+
+    function openCompareModal() {
+      var chosen = policies.filter(function (p) { return selectedCompare.indexOf(p.id) !== -1; });
+      var rows = [
+        ['Carrier', function (p) { return p.company; }],
+        ['Coverage', function (p) { return p.coverage; }],
+        ['Premium', function (p) { return '$' + p.premium + '/mo'; }],
+        ['Duration', function (p) { return p.duration; }],
+        ['Claims', function (p) { return p.claims; }]
+      ];
+      var html = '<table class="w-full border-collapse text-left font-body text-body-md"><thead><tr class="border-b border-light-outline-variant"><th class="py-gutter-xs pr-gutter-sm font-label text-label-sm text-light-on-surface-variant">Attribute</th>';
+      chosen.forEach(function (p) { html += '<th class="py-gutter-xs px-gutter-xs font-title text-title-md text-light-on-surface">' + p.name + '</th>'; });
+      html += '</tr></thead><tbody>';
+      rows.forEach(function (r) {
+        html += '<tr class="border-b border-dashed border-light-outline-variant"><td class="py-gutter-xs pr-gutter-sm font-label text-label-sm text-light-on-surface">' + r[0] + '</td>';
+        chosen.forEach(function (p) { html += '<td class="py-gutter-xs px-gutter-xs text-light-on-surface-variant">' + r[1](p) + '</td>'; });
+        html += '</tr>';
+      });
+      html += '</tbody></table>';
+      document.getElementById('compareTableWrap').innerHTML = html;
+      document.getElementById('compareModal').removeAttribute('hidden');
+    }
+
+    function closeCompareModal() { document.getElementById('compareModal').setAttribute('hidden', ''); }
+
+    function openPolicyModal(id) {
+      var p = policies.find(function (x) { return x.id === id; });
+      document.getElementById('pmCompany').textContent = p.company + ' · ' + p.category;
+      document.getElementById('pmTitle').textContent = p.name;
+      var pairs = [['Coverage', p.coverage], ['Premium', '$' + p.premium + '/mo'], ['Duration', p.duration], ['Benefits', p.benefits], ['Exclusions', p.exclusions], ['Eligibility', p.eligibility], ['Claims', p.claims]];
+      document.getElementById('pmBody').innerHTML = pairs.map(function (r) {
+        return '<div class="flex flex-col gap-0.5 py-gutter-xs border-b border-dashed border-light-outline-variant"><span class="font-label text-label-sm text-light-on-surface">' + r[0] + '</span><span class="font-body text-body-md text-light-on-surface-variant">' + r[1] + '</span></div>';
+      }).join('');
+      document.getElementById('policyModal').removeAttribute('hidden');
+    }
+    function closePolicyModal() { document.getElementById('policyModal').setAttribute('hidden', ''); }
+    function openRoleModal() { document.getElementById('roleModal').removeAttribute('hidden'); }
+    function closeRoleModal() { document.getElementById('roleModal').setAttribute('hidden', ''); }
+    function requestCallback(name) { showToast('Callback requested for ' + name + '.'); }
+    function showToast(msg) {
+      var el = document.getElementById('toastBanner');
+      document.getElementById('toastText').textContent = msg;
+      el.removeAttribute('hidden');
+      clearTimeout(window._t);
+      window._t = setTimeout(function () { el.setAttribute('hidden', ''); }, 3000);
+    }
+
+    renderPolicies();
+  </script>
+
+
+</body></html>

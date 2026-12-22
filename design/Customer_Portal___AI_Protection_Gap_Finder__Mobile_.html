@@ -1,0 +1,807 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InsureGrow AI — Customer Portal &amp; AI Protection Gap Finder (Mobile)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f868cb7eb77eaaad===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'cat-life': '#445FE7',
+        'cat-health': '#00B86C',
+        'cat-business': '#E0B808',
+        'cat-disability': '#DE2567',
+        'cat-property': '#D53811',
+        'success': '#006C47',
+        'warning': '#B45309',
+        'info': '#1D4ED8',
+        'light-primary': '#03140D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#172921',
+        'light-on-primary-container': '#7D9186',
+        'light-secondary': '#006C47',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#8AF5BE',
+        'light-on-secondary-container': '#00714B',
+        'light-tertiary': '#00093F',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#001873',
+        'light-on-tertiary-container': '#6B82FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F9F9',
+        'light-on-background': '#1A1C1C',
+        'light-surface': '#F9F9F9',
+        'light-surface-dim': '#DADADA',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F3F4',
+        'light-surface-container': '#EEEEEE',
+        'light-surface-container-high': '#E8E8E8',
+        'light-surface-container-highest': '#E2E2E2',
+        'light-on-surface': '#1A1C1C',
+        'light-surface-variant': '#DEE4DF',
+        'light-on-surface-variant': '#424844',
+        'light-outline': '#737874',
+        'light-outline-variant': '#C2C8C3',
+        'light-inverse-surface': '#2F3131',
+        'light-inverse-on-surface': '#F0F1F1',
+        'light-inverse-primary': '#B6CBBF',
+        'dark-primary': '#B6CBBF',
+        'dark-on-primary': '#22342C',
+        'dark-primary-container': '#172921',
+        'dark-on-primary-container': '#7D9186',
+        'dark-secondary': '#71DBA6',
+        'dark-on-secondary': '#003823',
+        'dark-secondary-container': '#34A373',
+        'dark-on-secondary-container': '#000703',
+        'dark-tertiary': '#BAC3FF',
+        'dark-on-tertiary': '#00208F',
+        'dark-tertiary-container': '#001873',
+        'dark-on-tertiary-container': '#6B82FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121414',
+        'dark-on-background': '#E2E2E2',
+        'dark-surface': '#121414',
+        'dark-surface-dim': '#121414',
+        'dark-surface-bright': '#37393A',
+        'dark-surface-container-lowest': '#0C0F0F',
+        'dark-surface-container-low': '#1A1C1C',
+        'dark-surface-container': '#1E2020',
+        'dark-surface-container-high': '#282A2B',
+        'dark-surface-container-highest': '#333535',
+        'dark-on-surface': '#E2E2E2',
+        'dark-surface-variant': '#424844',
+        'dark-on-surface-variant': '#C2C8C3',
+        'dark-outline': '#8C928E',
+        'dark-outline-variant': '#424844',
+        'dark-inverse-surface': '#E2E2E2',
+        'dark-inverse-on-surface': '#2F3131',
+        'dark-inverse-primary': '#4F6359',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Serif"', 'sans-serif'],
+        'headline': ['"Instrument Serif"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container">
+
+  <div class="min-h-screen flex flex-col bg-light-surface pb-24">
+
+    <!-- Compact Mobile Header -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="px-gutter-md h-14 flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-xs min-w-0">
+          <span class="w-7 h-7 bg-light-primary text-light-on-primary flex items-center justify-center rounded-sm shrink-0">
+            <span class="material-symbols-outlined text-[16px]">shield_with_heart</span>
+          </span>
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface whitespace-nowrap">InsureGrow AI</span>
+        </div>
+
+        <div class="flex items-center gap-gutter-xs shrink-0">
+          <button type="button" onclick="openRoleModal()" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs bg-light-surface-container-lowest text-light-on-surface rounded-sm border border-light-outline-variant hover:border-light-primary font-label text-label-sm whitespace-nowrap">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">badge</span>
+            <span>Sign In</span>
+          </button>
+          <button type="button" onclick="openAdvisorDrawer()" aria-label="Open AI Advisor" class="inline-flex items-center justify-center w-8 h-8 bg-light-secondary text-light-on-secondary rounded-sm shrink-0">
+            <span class="material-symbols-outlined text-[18px]">smart_toy</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Compact Editorial Intro Band -->
+    <section class="border-b border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-lg flex flex-col gap-gutter-xs">
+      <span role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs bg-light-secondary-container text-light-on-secondary-container rounded-sm w-fit">
+        <span class="w-1.5 h-1.5 rounded-full bg-light-secondary"></span>
+        <span class="font-label text-label-sm uppercase tracking-wider">AI Protection Gap Finder</span>
+      </span>
+      <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile text-light-on-surface text-balance">
+        Measure what your family and business need before comparing a policy.
+      </h1>
+      <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+        Complete the 3-part protection blueprint below to estimate your target coverage and match transparent policies.
+      </p>
+    </section>
+
+    <main id="gap-finder" class="flex-1 w-full px-gutter-md py-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Live Protection Gap Summary Card -->
+      <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-md flex flex-col gap-gutter-sm relative">
+        <span aria-hidden="true" class="w-1 h-1 bg-light-primary absolute top-2 left-2"></span>
+        <span aria-hidden="true" class="w-1 h-1 bg-light-primary absolute top-2 right-2"></span>
+
+        <header class="flex items-start justify-between gap-gutter-sm border-b border-light-outline-variant pb-gutter-xs">
+          <div>
+            <span class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider">LIVE PROJECTION · ESTIMATE</span>
+            <h2 class="font-title text-title-lg text-light-on-surface">Protection Gap Summary</h2>
+          </div>
+          <span id="railCoveragePct" class="px-gutter-xs py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-sm font-label text-label-sm text-light-on-surface-variant tabular-nums whitespace-nowrap">22% covered</span>
+        </header>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex items-baseline justify-between py-gutter-xs border-b border-dashed border-light-outline-variant">
+            <span class="font-body text-body-md text-light-on-surface-variant">Estimated requirement</span>
+            <span id="railNeed" class="font-title text-title-md text-light-on-surface tabular-nums">$1,136,000</span>
+          </div>
+          <div class="flex items-baseline justify-between py-gutter-xs border-b border-dashed border-light-outline-variant">
+            <span class="font-body text-body-md text-light-on-surface-variant">Existing coverage</span>
+            <span id="railExisting" class="font-title text-title-md text-light-secondary tabular-nums">$250,000</span>
+          </div>
+          <div class="flex items-baseline justify-between py-gutter-xs">
+            <span class="font-title text-title-md text-light-on-surface">Potential coverage gap</span>
+            <span id="railGap" class="font-headline text-headline-md text-light-error tabular-nums">$886,000</span>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="w-full h-2 bg-light-surface-container-high border border-light-outline-variant overflow-hidden flex">
+            <div id="railBarExisting" class="h-full bg-light-secondary transition-colors duration-state-change" style="width: 22%;"></div>
+          </div>
+          <p class="font-label text-label-sm text-light-on-surface-variant">
+            Updates live as you adjust income, obligations, and existing policies.
+          </p>
+        </div>
+      </article>
+
+      <!-- Smart Financial Protection Assessment Form -->
+      <form id="gapFinderForm" onsubmit="handleAssessmentSubmit(event)" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm divide-y divide-light-outline-variant">
+
+        <div class="p-gutter-md flex items-center justify-between gap-gutter-sm bg-light-surface-container-low">
+          <div>
+            <span class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider">ASSESSMENT BLUEPRINT</span>
+            <h2 class="font-headline text-headline-md text-light-on-surface">Protection Profile</h2>
+          </div>
+          <button type="button" onclick="resetSampleData()" class="font-label text-label-sm text-light-secondary hover:underline whitespace-nowrap">
+            Reset Sample
+          </button>
+        </div>
+
+        <!-- Section 01 -->
+        <section class="p-gutter-md">
+          <button type="button" onclick="toggleAccordion(&#39;sec1&#39;)" aria-expanded="true" aria-controls="sec1-body" class="w-full flex items-center justify-between gap-gutter-sm text-left">
+            <div class="flex items-center gap-gutter-xs">
+              <span class="inline-flex items-center justify-center w-6 h-6 bg-light-primary text-light-on-primary rounded-sm font-label text-label-sm tabular-nums shrink-0">01</span>
+              <span class="font-title text-title-md text-light-on-surface">Household &amp; Cash Flow</span>
+            </div>
+            <span id="sec1-icon" class="material-symbols-outlined text-[20px] text-light-on-surface-variant">expand_less</span>
+          </button>
+
+          <div id="sec1-body" class="mt-gutter-md flex flex-col gap-gutter-sm">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface">Full name</span>
+              <input id="fullName" type="text" required value="Maya Lin-Carter" class="w-full px-gutter-md py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-light-on-surface">Age</span>
+                <input id="age" type="number" min="18" max="85" required value="37" oninput="updateLiveRail()" class="w-full px-gutter-md py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-body text-body-md tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </label>
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-light-on-surface">Dependents</span>
+                <input id="familyMembers" type="number" min="0" max="15" required value="3" oninput="updateLiveRail()" class="w-full px-gutter-md py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-body text-body-md tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </label>
+            </div>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface">Occupation / Role</span>
+              <input id="occupation" type="text" required value="Architecture Studio Owner" class="w-full px-gutter-md py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-light-on-surface">Income ($/mo)</span>
+                <input id="monthlyIncome" type="number" min="0" step="100" required value="7800" oninput="updateLiveRail()" class="w-full px-gutter-md py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-body text-body-md tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </label>
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-light-on-surface">Expenses ($/mo)</span>
+                <input id="monthlyExpenses" type="number" min="0" step="100" required value="4400" oninput="updateLiveRail()" class="w-full px-gutter-md py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-body text-body-md tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </label>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 02 -->
+        <section class="p-gutter-md">
+          <button type="button" onclick="toggleAccordion(&#39;sec2&#39;)" aria-expanded="true" aria-controls="sec2-body" class="w-full flex items-center justify-between gap-gutter-sm text-left">
+            <div class="flex items-center gap-gutter-xs">
+              <span class="inline-flex items-center justify-center w-6 h-6 bg-light-primary text-light-on-primary rounded-sm font-label text-label-sm tabular-nums shrink-0">02</span>
+              <span class="font-title text-title-md text-light-on-surface">Coverage, Obligations &amp; Budget</span>
+            </div>
+            <span id="sec2-icon" class="material-symbols-outlined text-[20px] text-light-on-surface-variant">expand_less</span>
+          </button>
+
+          <div id="sec2-body" class="mt-gutter-md flex flex-col gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface">Existing insurance coverage (USD)</span>
+              <input id="existingCoverage" type="number" min="0" step="5000" required value="250000" oninput="updateLiveRail()" class="w-full px-gutter-md py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-body text-body-md tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface">Expected monthly premium budget (USD)</span>
+              <input id="monthlyBudget" type="number" min="20" step="10" required value="220" oninput="updateLiveRail()" class="w-full px-gutter-md py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-body text-body-md tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface">Financial responsibilities</span>
+              <div class="flex flex-col gap-gutter-xs">
+                <label class="flex items-center gap-gutter-sm p-gutter-sm border border-light-outline-variant rounded-sm bg-light-surface-container-low cursor-pointer">
+                  <input type="checkbox" name="resp" value="mortgage" checked onchange="updateLiveRail()" class="rounded-sm text-light-primary focus:ring-light-primary">
+                  <span class="font-body text-body-md text-light-on-surface">Home mortgage ($280,000 balance)</span>
+                </label>
+                <label class="flex items-center gap-gutter-sm p-gutter-sm border border-light-outline-variant rounded-sm bg-light-surface-container-low cursor-pointer">
+                  <input type="checkbox" name="resp" value="business" checked onchange="updateLiveRail()" class="rounded-sm text-light-primary focus:ring-light-primary">
+                  <span class="font-body text-body-md text-light-on-surface">Business credit line &amp; 4-person payroll</span>
+                </label>
+                <label class="flex items-center gap-gutter-sm p-gutter-sm border border-light-outline-variant rounded-sm bg-light-surface-container-low cursor-pointer">
+                  <input type="checkbox" name="resp" value="education" onchange="updateLiveRail()" class="rounded-sm text-light-primary focus:ring-light-primary">
+                  <span class="font-body text-body-md text-light-on-surface">Children&#39;s future tuition fund</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface">Insurance preferences</span>
+              <div class="flex flex-wrap gap-gutter-xs">
+                <label class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs border border-light-outline-variant rounded-sm bg-light-surface-container-lowest cursor-pointer">
+                  <input type="checkbox" name="pref" value="life" checked class="rounded-sm text-light-primary focus:ring-light-primary">
+                  <span class="w-2 h-2 rounded-full bg-cat-life"></span>
+                  <span class="font-label text-label-sm text-light-on-surface">Term Life</span>
+                </label>
+                <label class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs border border-light-outline-variant rounded-sm bg-light-surface-container-lowest cursor-pointer">
+                  <input type="checkbox" name="pref" value="health" checked class="rounded-sm text-light-primary focus:ring-light-primary">
+                  <span class="w-2 h-2 rounded-full bg-cat-health"></span>
+                  <span class="font-label text-label-sm text-light-on-surface">Health</span>
+                </label>
+                <label class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs border border-light-outline-variant rounded-sm bg-light-surface-container-lowest cursor-pointer">
+                  <input type="checkbox" name="pref" value="business" checked class="rounded-sm text-light-primary focus:ring-light-primary">
+                  <span class="w-2 h-2 rounded-full bg-cat-business"></span>
+                  <span class="font-label text-label-sm text-light-on-surface">Business</span>
+                </label>
+                <label class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs border border-light-outline-variant rounded-sm bg-light-surface-container-lowest cursor-pointer">
+                  <input type="checkbox" name="pref" value="disability" class="rounded-sm text-light-primary focus:ring-light-primary">
+                  <span class="w-2 h-2 rounded-full bg-cat-disability"></span>
+                  <span class="font-label text-label-sm text-light-on-surface">Disability</span>
+                </label>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 03 -->
+        <section class="p-gutter-md">
+          <button type="button" onclick="toggleAccordion(&#39;sec3&#39;)" aria-expanded="true" aria-controls="sec3-body" class="w-full flex items-center justify-between gap-gutter-sm text-left">
+            <div class="flex items-center gap-gutter-xs">
+              <span class="inline-flex items-center justify-center w-6 h-6 bg-light-primary text-light-on-primary rounded-sm font-label text-label-sm tabular-nums shrink-0">03</span>
+              <span class="font-title text-title-md text-light-on-surface">Contact &amp; Consent</span>
+            </div>
+            <span id="sec3-icon" class="material-symbols-outlined text-[20px] text-light-on-surface-variant">expand_less</span>
+          </button>
+
+          <div id="sec3-body" class="mt-gutter-md flex flex-col gap-gutter-sm">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface">Email address</span>
+              <input id="email" type="email" required value="maya@carterstudio.co" inputmode="email" class="w-full px-gutter-md py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface">Phone number</span>
+              <input id="phone" type="tel" required value="(415) 890-3412" inputmode="tel" class="w-full px-gutter-md py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-body text-body-md tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+            <label class="flex items-start gap-gutter-sm p-gutter-sm bg-light-surface-container-low border border-light-outline-variant rounded-sm cursor-pointer">
+              <input id="consentCheck" type="checkbox" required checked class="mt-0.5 rounded-sm text-light-primary focus:ring-light-primary">
+              <span class="font-label text-label-sm text-light-on-surface-variant">
+                I consent to InsureGrow AI processing my profile for estimated protection assessments and advisor callbacks.
+              </span>
+            </label>
+          </div>
+        </section>
+
+        <!-- Form Submit Bar -->
+        <div class="p-gutter-md bg-light-surface-container-low flex flex-col gap-gutter-sm">
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm bg-light-primary text-light-on-primary rounded-sm border border-light-primary hover:bg-light-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">analytics</span>
+            <span class="font-label text-label-lg">Calculate Protection Gap</span>
+          </button>
+          <p class="font-label text-label-sm text-light-on-surface-variant text-center">
+            Educational estimate only — not guaranteed or licensed financial advice.
+          </p>
+        </div>
+      </form>
+
+      <!-- PERSONALIZED ASSESSMENT RESULTS -->
+      <section id="assessmentResults" class="flex flex-col gap-gutter-md">
+        <div class="border-b border-light-outline-variant pb-gutter-xs flex flex-col gap-gutter-xs">
+          <span class="px-gutter-sm py-gutter-xs bg-light-secondary-container text-light-on-secondary-container rounded-sm font-label text-label-sm uppercase tracking-wider w-fit">ESTIMATE · PERSONALIZED REPORT</span>
+          <h2 class="font-headline text-headline-lg-mobile text-light-on-surface">Your Protection Gap Assessment</h2>
+          <span id="reportTimestamp" class="font-label text-label-sm text-light-on-surface-variant">Prepared for Maya Lin-Carter</span>
+        </div>
+
+        <div class="grid grid-cols-1 gap-gutter-sm">
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div>
+              <span class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider block">ESTIMATED REQUIREMENT</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant">10× income + obligations</span>
+            </div>
+            <p id="resNeed" class="font-headline text-headline-md text-light-on-surface tabular-nums">$1,136,000</p>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div>
+              <span class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider block">EXISTING COVERAGE</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant">Declared active policies</span>
+            </div>
+            <p id="resExisting" class="font-headline text-headline-md text-light-secondary tabular-nums">$250,000</p>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div>
+              <span class="font-label text-label-sm text-light-error uppercase tracking-wider block">POTENTIAL COVERAGE GAP</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant">Shortfall within $220/mo</span>
+            </div>
+            <p id="resGap" class="font-headline text-headline-md text-light-error tabular-nums">$886,000</p>
+          </article>
+        </div>
+
+        <div class="bg-light-surface-container-low border border-dashed border-light-outline rounded-sm p-gutter-md flex items-start gap-gutter-xs">
+          <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant shrink-0 mt-0.5" aria-hidden="true">info</span>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface">Model Assumptions &amp; Educational Notice</span>
+            <p id="resAssumptions" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Assumes 10 years of income replacement ($936,000) plus $200,000 in obligation buffers, minus $250,000 existing coverage. Educational estimates only, not guaranteed underwriting or financial advice.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SUITABLE AVAILABLE POLICIES -->
+      <section id="recommended-policies" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h3 class="font-title text-title-lg text-light-on-surface">Suitable Policies</h3>
+          <span class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider">3 MATCHED</span>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-md flex flex-col gap-gutter-sm">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <div>
+                <h4 class="font-title text-title-lg text-light-on-surface">Horizon Term Life 20</h4>
+                <p class="font-label text-label-sm text-light-on-surface-variant">Northstar Assurance Co.</p>
+              </div>
+              <span class="w-2.5 h-2.5 rounded-full bg-cat-life shrink-0"></span>
+            </header>
+            <div class="flex items-baseline justify-between py-gutter-xs border-y border-dashed border-light-outline-variant">
+              <span class="font-title text-title-md text-light-on-surface tabular-nums">$900,000 cover</span>
+              <span class="font-label text-label-md text-light-secondary tabular-nums">Est. $68/mo</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant">20-year level term with convertible business loan rider.</p>
+            <footer class="flex items-center gap-gutter-xs">
+              <button type="button" onclick="openPolicyModal(&#39;horizon&#39;)" class="flex-1 px-gutter-sm py-gutter-xs bg-light-primary text-light-on-primary rounded-sm font-label text-label-sm">View Details</button>
+              <button type="button" onclick="requestCallback(&#39;Horizon Term Life 20&#39;)" class="flex-1 px-gutter-sm py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-sm font-label text-label-sm">Request Callback</button>
+            </footer>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-md flex flex-col gap-gutter-sm">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <div>
+                <h4 class="font-title text-title-lg text-light-on-surface">Founders Shield Key-Person</h4>
+                <p class="font-label text-label-sm text-light-on-surface-variant">Alder &amp; Cedar Mutual</p>
+              </div>
+              <span class="w-2.5 h-2.5 rounded-full bg-cat-business shrink-0"></span>
+            </header>
+            <div class="flex items-baseline justify-between py-gutter-xs border-y border-dashed border-light-outline-variant">
+              <span class="font-title text-title-md text-light-on-surface tabular-nums">$350,000 cover</span>
+              <span class="font-label text-label-md text-light-secondary tabular-nums">Est. $74/mo</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant">Covers studio payroll continuity and lease obligations.</p>
+            <footer class="flex items-center gap-gutter-xs">
+              <button type="button" onclick="openPolicyModal(&#39;founders&#39;)" class="flex-1 px-gutter-sm py-gutter-xs bg-light-primary text-light-on-primary rounded-sm font-label text-label-sm">View Details</button>
+              <button type="button" onclick="requestCallback(&#39;Founders Shield Key-Person&#39;)" class="flex-1 px-gutter-sm py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-sm font-label text-label-sm">Request Callback</button>
+            </footer>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-md flex flex-col gap-gutter-sm">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <div>
+                <h4 class="font-title text-title-lg text-light-on-surface">SteadyPay Own-Occupation</h4>
+                <p class="font-label text-label-sm text-light-on-surface-variant">Harborline Benefits</p>
+              </div>
+              <span class="w-2.5 h-2.5 rounded-full bg-cat-disability shrink-0"></span>
+            </header>
+            <div class="flex items-baseline justify-between py-gutter-xs border-y border-dashed border-light-outline-variant">
+              <span class="font-title text-title-md text-light-on-surface tabular-nums">$5,000/mo benefit</span>
+              <span class="font-label text-label-md text-light-secondary tabular-nums">Est. $69/mo</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant">90-day waiting period and own-occupation definition.</p>
+            <footer class="flex items-center gap-gutter-xs">
+              <button type="button" onclick="openPolicyModal(&#39;steadypay&#39;)" class="flex-1 px-gutter-sm py-gutter-xs bg-light-primary text-light-on-primary rounded-sm font-label text-label-sm">View Details</button>
+              <button type="button" onclick="requestCallback(&#39;SteadyPay Own-Occupation&#39;)" class="flex-1 px-gutter-sm py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-sm font-label text-label-sm">Request Callback</button>
+            </footer>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav aria-label="Mobile Customer Navigation" class="fixed bottom-0 inset-x-0 z-30 bg-light-surface-container-lowest border-t border-light-outline-variant h-16 px-gutter-sm grid grid-cols-4 gap-gutter-xs items-center">
+      <a href="#gap-finder" class="flex flex-col items-center justify-center gap-0.5 text-light-primary font-label text-label-sm">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">calculate</span>
+        <span>Gap Form</span>
+      </a>
+      <a href="#assessmentResults" class="flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">assignment</span>
+        <span>Results</span>
+      </a>
+      <a href="#recommended-policies" class="flex flex-col items-center justify-center gap-0.5 text-light-on-surface-variant hover:text-light-on-surface font-label text-label-sm">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">verified_user</span>
+        <span>Policies</span>
+      </a>
+      <button type="button" onclick="openAdvisorDrawer()" class="flex flex-col items-center justify-center gap-0.5 text-light-secondary font-label text-label-sm">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">smart_toy</span>
+        <span>AI Advisor</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- AI INSURANCE ADVISOR DRAWER -->
+  <div id="advisorBackdrop" hidden onclick="closeAdvisorDrawer()" class="fixed inset-0 z-40 bg-light-primary/30"></div>
+  <aside id="advisorDrawer" hidden aria-label="AI Insurance Advisor" class="fixed inset-0 z-50 w-full min-h-screen bg-light-surface-container-lowest flex flex-col justify-between">
+    <div class="p-gutter-md border-b border-light-outline-variant flex items-center justify-between gap-gutter-sm bg-light-surface-container-low">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="w-8 h-8 rounded-sm bg-light-secondary text-light-on-secondary flex items-center justify-center">
+          <span class="material-symbols-outlined text-[18px]">smart_toy</span>
+        </span>
+        <div>
+          <h2 class="font-title text-title-md text-light-on-surface">AI Insurance Advisor</h2>
+          <p class="font-label text-label-sm text-light-on-surface-variant">Demo Mode · Ready for Gemini API</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-gutter-xs">
+        <button type="button" onclick="toggleApiConfig()" aria-label="Configure AI API" class="w-8 h-8 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest flex items-center justify-center text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-[16px]">tune</span>
+        </button>
+        <button type="button" onclick="closeAdvisorDrawer()" aria-label="Close AI Advisor" class="w-8 h-8 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest flex items-center justify-center text-light-on-surface">
+          <span class="material-symbols-outlined text-[16px]">close</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="apiConfigPanel" hidden class="p-gutter-md bg-light-surface-container-low border-b border-light-outline-variant flex flex-col gap-gutter-xs">
+      <label class="flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-sm text-light-on-surface">Gemini API Key (Optional)</span>
+        <div class="flex gap-gutter-xs">
+          <input id="geminiKeyInput" type="password" placeholder="AIzaSy..." class="flex-1 px-gutter-sm py-gutter-xs bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-body text-body-md">
+          <button type="button" onclick="saveApiKey()" class="px-gutter-md py-gutter-xs bg-light-primary text-light-on-primary rounded-sm font-label text-label-sm">Save</button>
+        </div>
+      </label>
+      <span id="apiKeyStatus" class="font-label text-label-sm text-light-on-surface-variant">Using built-in insurance knowledge engine.</span>
+    </div>
+
+    <div id="advisorMessages" class="flex-1 overflow-y-auto p-gutter-md flex flex-col gap-gutter-md">
+      <div class="p-gutter-md bg-light-surface-container-low border border-light-outline-variant rounded-sm flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider">AI Advisor</span>
+        <p class="font-body text-body-md text-light-on-surface">
+          Hello Maya. I can explain terms like waiting periods or exclusions, compare Term Life vs. Key-Person coverage, or connect you with a licensed agent.
+        </p>
+      </div>
+    </div>
+
+    <div class="p-gutter-md border-t border-light-outline-variant bg-light-surface-container-low flex flex-col gap-gutter-sm">
+      <div class="flex flex-wrap gap-gutter-xs">
+        <button type="button" onclick="sendAdvisorQuick(&#39;What is a waiting period?&#39;)" class="px-gutter-sm py-gutter-xs bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-label text-label-sm text-light-on-surface">Waiting periods?</button>
+        <button type="button" onclick="sendAdvisorQuick(&#39;What are common exclusions?&#39;)" class="px-gutter-sm py-gutter-xs bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-label text-label-sm text-light-on-surface">Exclusions?</button>
+        <button type="button" onclick="sendAdvisorQuick(&#39;Connect me to a human agent&#39;)" class="px-gutter-sm py-gutter-xs bg-light-secondary-container text-light-on-secondary-container rounded-sm font-label text-label-sm">Human agent</button>
+      </div>
+      <form onsubmit="handleAdvisorSend(event)" class="flex gap-gutter-xs">
+        <input id="advisorInput" type="text" placeholder="Ask about benefits or policies..." class="flex-1 px-gutter-md py-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant rounded-sm font-body text-body-md">
+        <button type="submit" class="px-gutter-md py-gutter-sm bg-light-primary text-light-on-primary rounded-sm font-label text-label-md">Send</button>
+      </form>
+    </div>
+  </aside>
+
+  <!-- PARTNER SIGN IN / ROLE MODAL -->
+  <div id="roleModal" hidden class="fixed inset-0 z-50 flex items-center justify-center p-gutter-md bg-light-primary/40">
+    <div class="w-full max-w-md bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
+      <header class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+        <h2 class="font-headline text-headline-md text-light-on-surface">Select InsureGrow AI Portal</h2>
+        <button type="button" onclick="closeRoleModal()" aria-label="Close modal" class="w-8 h-8 border border-light-outline-variant rounded-sm flex items-center justify-center"><span class="material-symbols-outlined text-[18px]">close</span></button>
+      </header>
+      <div class="grid grid-cols-1 gap-gutter-xs">
+        <a href="../auth-signin/RoleSignIn.html" class="p-gutter-sm border border-light-outline-variant hover:border-light-primary rounded-sm flex items-center justify-between">
+          <div><div class="font-title text-title-md">Role-Based Sign In</div><div class="font-body text-body-md text-light-on-surface-variant">Agent, Admin &amp; Customer MFA login</div></div>
+          <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant">arrow_forward</span>
+        </a>
+        <a href="../agent-dashboard-mobile/AgentDashboardMobile.html" class="p-gutter-sm border border-light-outline-variant hover:border-light-primary rounded-sm"><div class="font-title text-title-md">Agent Dashboard (Mobile)</div><div class="font-body text-body-md text-light-on-surface-variant">Assigned leads &amp; callbacks</div></a>
+        <a href="../company-admin-dashboard-mobile/CompanyAdminDashboardMobile.html" class="p-gutter-sm border border-light-outline-variant hover:border-light-primary rounded-sm"><div class="font-title text-title-md">Company Admin (Mobile)</div><div class="font-body text-body-md text-light-on-surface-variant">Carrier telemetry &amp; agents</div></a>
+        <a href="../super-admin-dashboard/SuperAdminDashboard.html" class="p-gutter-sm border border-light-outline-variant hover:border-light-primary rounded-sm"><div class="font-title text-title-md">Super Admin</div><div class="font-body text-body-md text-light-on-surface-variant">Platform governance</div></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- POLICY DETAIL MODAL -->
+  <div id="policyModal" hidden class="fixed inset-0 z-50 flex items-center justify-center p-gutter-md bg-light-primary/40">
+    <div class="w-full max-w-md bg-light-surface-container-lowest border border-light-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-md">
+      <header class="flex items-start justify-between border-b border-light-outline-variant pb-gutter-sm">
+        <div>
+          <span id="pmCompany" class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider">Northstar Assurance Co.</span>
+          <h2 id="pmTitle" class="font-headline text-headline-md text-light-on-surface">Horizon Term Life 20</h2>
+        </div>
+        <button type="button" onclick="closePolicyModal()" aria-label="Close policy details" class="w-8 h-8 border border-light-outline-variant rounded-sm flex items-center justify-center">
+          <span class="material-symbols-outlined text-[18px]">close</span>
+        </button>
+      </header>
+      <div id="pmBody" class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface-variant"></div>
+      <footer class="pt-gutter-sm border-t border-light-outline-variant flex justify-end gap-gutter-sm">
+        <button type="button" onclick="closePolicyModal()" class="px-gutter-md py-gutter-xs border border-light-outline-variant rounded-sm font-label text-label-md">Close</button>
+        <button type="button" onclick="requestCallback(document.getElementById(&#39;pmTitle&#39;).textContent); closePolicyModal();" class="px-gutter-md py-gutter-xs bg-light-primary text-light-on-primary rounded-sm font-label text-label-md">Request Callback</button>
+      </footer>
+    </div>
+  </div>
+
+  <div id="toastBanner" hidden role="status" class="fixed bottom-20 inset-x-4 z-50 bg-light-primary text-light-on-primary px-gutter-md py-gutter-sm rounded-sm flex items-center gap-gutter-sm">
+    <span class="material-symbols-outlined text-[18px] shrink-0">check_circle</span>
+    <span id="toastText" class="font-label text-label-md"></span>
+  </div>
+
+  <script>
+    function fmtUSD(n) { return '$' + Math.max(0, Math.round(n)).toLocaleString('en-US'); }
+
+    function updateLiveRail() {
+      var income = parseFloat(document.getElementById('monthlyIncome').value) || 0;
+      var existing = parseFloat(document.getElementById('existingCoverage').value) || 0;
+      var obligations = 0;
+      document.querySelectorAll('input[name="resp"]:checked').forEach(function (c) {
+        if (c.value === 'mortgage') obligations += 120000;
+        if (c.value === 'business') obligations += 80000;
+        if (c.value === 'education') obligations += 60000;
+      });
+      var need = (income * 12 * 10) + obligations;
+      var gap = Math.max(0, need - existing);
+      var pct = need > 0 ? Math.min(100, Math.round((existing / need) * 100)) : 100;
+      document.getElementById('railNeed').textContent = fmtUSD(need);
+      document.getElementById('railExisting').textContent = fmtUSD(existing);
+      document.getElementById('railGap').textContent = fmtUSD(gap);
+      document.getElementById('railCoveragePct').textContent = pct + '% covered';
+      document.getElementById('railBarExisting').style.width = pct + '%';
+      return { need: need, existing: existing, gap: gap, income: income, obligations: obligations };
+    }
+
+    function handleAssessmentSubmit(e) {
+      e.preventDefault();
+      var stats = updateLiveRail();
+      var name = document.getElementById('fullName').value || 'Customer';
+      var budget = parseFloat(document.getElementById('monthlyBudget').value) || 200;
+      document.getElementById('reportTimestamp').textContent = 'Prepared for ' + name;
+      document.getElementById('resNeed').textContent = fmtUSD(stats.need);
+      document.getElementById('resExisting').textContent = fmtUSD(stats.existing);
+      document.getElementById('resGap').textContent = fmtUSD(stats.gap);
+      document.getElementById('resAssumptions').textContent =
+        'Assumes 10 years of income replacement (' + fmtUSD(stats.income * 120) + ') plus ' + fmtUSD(stats.obligations) +
+        ' in obligation buffers, minus ' + fmtUSD(stats.existing) + ' existing coverage, targeting ' + fmtUSD(budget) +
+        '/mo. Educational estimates only, not guaranteed underwriting or financial advice.';
+      document.getElementById('assessmentResults').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      showToast('Protection Gap Assessment updated.');
+    }
+
+    function toggleAccordion(id) {
+      var body = document.getElementById(id + '-body');
+      var icon = document.getElementById(id + '-icon');
+      if (body.hasAttribute('hidden')) { body.removeAttribute('hidden'); icon.textContent = 'expand_less'; }
+      else { body.setAttribute('hidden', ''); icon.textContent = 'expand_more'; }
+    }
+
+    function resetSampleData() {
+      document.getElementById('fullName').value = 'Maya Lin-Carter';
+      document.getElementById('age').value = '37';
+      document.getElementById('familyMembers').value = '3';
+      document.getElementById('occupation').value = 'Architecture Studio Owner';
+      document.getElementById('monthlyIncome').value = '7800';
+      document.getElementById('monthlyExpenses').value = '4400';
+      document.getElementById('existingCoverage').value = '250000';
+      document.getElementById('monthlyBudget').value = '220';
+      updateLiveRail();
+      showToast('Sample profile restored.');
+    }
+
+    function openAdvisorDrawer() {
+      document.getElementById('advisorBackdrop').removeAttribute('hidden');
+      document.getElementById('advisorDrawer').removeAttribute('hidden');
+    }
+    function closeAdvisorDrawer() {
+      document.getElementById('advisorBackdrop').setAttribute('hidden', '');
+      document.getElementById('advisorDrawer').setAttribute('hidden', '');
+    }
+    function toggleApiConfig() {
+      var p = document.getElementById('apiConfigPanel');
+      if (p.hasAttribute('hidden')) p.removeAttribute('hidden');
+      else p.setAttribute('hidden', '');
+    }
+    function saveApiKey() {
+      var val = document.getElementById('geminiKeyInput').value.trim();
+      document.getElementById('apiKeyStatus').textContent = val ? 'API key saved for this session.' : 'Using built-in insurance knowledge engine.';
+    }
+    function appendAdvisorMsg(sender, text) {
+      var wrap = document.getElementById('advisorMessages');
+      var div = document.createElement('div');
+      div.className = sender === 'user'
+        ? 'p-gutter-sm bg-light-primary text-light-on-primary rounded-sm self-end max-w-[85%]'
+        : 'p-gutter-sm bg-light-surface-container-low border border-light-outline-variant rounded-sm flex flex-col gap-gutter-xs max-w-[92%]';
+      div.innerHTML = sender === 'user'
+        ? '<p class="font-body text-body-md">' + text + '</p>'
+        : '<span class="font-label text-label-sm text-light-secondary uppercase tracking-wider">AI Advisor</span><p class="font-body text-body-md text-light-on-surface">' + text + '</p>';
+      wrap.appendChild(div);
+      wrap.scrollTop = wrap.scrollHeight;
+    }
+    function getPredefinedReply(q) {
+      var lower = q.toLowerCase();
+      if (lower.indexOf('waiting') !== -1) return 'A waiting period is the time between a qualifying event and when benefits begin paying out. SteadyPay Own-Occupation uses a 90-day period.';
+      if (lower.indexOf('exclusion') !== -1) return 'Exclusions are specific situations a policy does not cover, such as pre-existing conditions during an initial look-back window.';
+      if (lower.indexOf('agent') !== -1 || lower.indexOf('human') !== -1) return 'Click "Request Callback" on any matched policy and a licensed InsureGrow agent will follow up with your assessment.';
+      return 'Closing your gap with Horizon Term Life 20 ($68/mo) and Founders Shield Key-Person ($74/mo) fits inside your $220/mo budget.';
+    }
+    function sendAdvisorQuick(q) {
+      appendAdvisorMsg('user', q);
+      setTimeout(function () { appendAdvisorMsg('ai', getPredefinedReply(q)); }, 180);
+    }
+    function handleAdvisorSend(e) {
+      e.preventDefault();
+      var input = document.getElementById('advisorInput');
+      var q = input.value.trim();
+      if (!q) return;
+      input.value = '';
+      sendAdvisorQuick(q);
+    }
+
+    function openRoleModal() { document.getElementById('roleModal').removeAttribute('hidden'); }
+    function closeRoleModal() { document.getElementById('roleModal').setAttribute('hidden', ''); }
+
+    var policyDetails = {
+      horizon: {
+        company: 'Northstar Assurance Co.',
+        title: 'Horizon Term Life 20',
+        rows: [
+          ['Category', 'Term Life Insurance'],
+          ['Coverage', '$900,000 · 20-year level term'],
+          ['Est. Premium', '$68 / month'],
+          ['Benefits', 'Death benefit, terminal illness advance, convertible'],
+          ['Exclusions', '2-year contestability; undisclosed aviation']
+        ]
+      },
+      founders: {
+        company: 'Alder & Cedar Mutual',
+        title: 'Founders Shield Key-Person',
+        rows: [
+          ['Category', 'Business Continuity'],
+          ['Coverage', '$350,000 · 10-year renewable'],
+          ['Est. Premium', '$74 / month'],
+          ['Benefits', 'Payroll continuity, lease & credit protection'],
+          ['Exclusions', 'Pre-existing chronic conditions in first 12 mo']
+        ]
+      },
+      steadypay: {
+        company: 'Harborline Benefits',
+        title: 'SteadyPay Own-Occupation',
+        rows: [
+          ['Category', 'Income Disability'],
+          ['Coverage', '$5,000/mo benefit · To age 65'],
+          ['Est. Premium', '$69 / month'],
+          ['Waiting Period', '90 days before first monthly benefit payout']
+        ]
+      }
+    };
+    function openPolicyModal(key) {
+      var p = policyDetails[key];
+      document.getElementById('pmCompany').textContent = p.company;
+      document.getElementById('pmTitle').textContent = p.title;
+      var html = '';
+      p.rows.forEach(function (r) {
+        html += '<div class="flex flex-col gap-0.5 py-gutter-xs border-b border-dashed border-light-outline-variant">' +
+          '<span class="font-label text-label-sm text-light-on-surface">' + r[0] + '</span>' +
+          '<span class="font-body text-body-md text-light-on-surface-variant">' + r[1] + '</span></div>';
+      });
+      document.getElementById('pmBody').innerHTML = html;
+      document.getElementById('policyModal').removeAttribute('hidden');
+    }
+    function closePolicyModal() { document.getElementById('policyModal').setAttribute('hidden', ''); }
+    function requestCallback(policyName) { showToast('Callback requested for ' + policyName + '.'); }
+    function showToast(msg) {
+      var el = document.getElementById('toastBanner');
+      document.getElementById('toastText').textContent = msg;
+      el.removeAttribute('hidden');
+      clearTimeout(window._t);
+      window._t = setTimeout(function () { el.setAttribute('hidden', ''); }, 3200);
+    }
+    updateLiveRail();
+  </script>
+
+
+</body></html>
